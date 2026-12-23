@@ -15,14 +15,14 @@ export function BlogHero({ summary }: { summary: string }): ReactElement {
         aria-hidden="true"
         className="pointer-events-none absolute -top-48 -right-24 h-[620px] w-[760px] bg-[radial-gradient(closest-side,rgba(139,92,246,0.22),transparent_70%)]"
       />
-      <div className="relative mx-auto max-w-7xl px-6 pt-6">
+      <div className="relative mx-auto max-w-7xl px-6 pt-6 text-center">
         <CaseStudyBreadcrumb
           items={[{ label: "Home", href: "/" }, { label: BLOG_LISTING.breadcrumb }]}
         />
-        <h1 className="mt-6 max-w-[20ch] text-4xl font-extrabold leading-[1.08] tracking-tight text-white text-balance sm:text-5xl lg:text-6xl">
+        <h1 className="mx-auto mt-6 max-w-[20ch] text-4xl font-extrabold leading-[1.08] tracking-tight text-white text-balance sm:text-5xl lg:text-6xl">
           {BLOG_LISTING.title}
         </h1>
-        <p className="mt-5 max-w-[60ch] text-lg text-gray-300">{BLOG_LISTING.lede}</p>
+        <p className="mx-auto mt-5 max-w-[60ch] text-lg text-gray-300">{BLOG_LISTING.lede}</p>
         <p className="mt-4 text-sm text-gray-400">{summary}</p>
       </div>
     </section>
@@ -70,7 +70,7 @@ export function BlogTopicTiles({ posts, activeTopic, onSelect }: BlogTopicTilesP
 
 export function BlogIndustryLinks(): ReactElement {
   return (
-    <div className="mt-6 flex flex-wrap items-center gap-2.5 text-sm text-gray-400">
+    <div className="mt-6 flex flex-wrap items-center justify-center gap-2.5 text-sm text-gray-400">
       {BLOG_LISTING.industriesLabel}
       {BLOG_INDUSTRY_LINKS.map((industry) => (
         <Link

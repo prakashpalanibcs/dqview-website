@@ -53,15 +53,15 @@ export default function CaseStudyDetail({ study }: { study: CaseStudy }) {
               { label: study.breadcrumb },
             ]}
           />
-          <div className="mt-6 grid items-center gap-12 lg:grid-cols-[1.15fr_0.85fr]">
-            <div>
-              <CaseStudyTags study={study} className="mb-4 text-sm" />
+          <div className="mt-6">
+            <div className="mx-auto max-w-4xl text-center">
+              <CaseStudyTags study={study} className="mb-4 justify-center text-sm" />
               <h1 className="text-4xl font-extrabold leading-[1.08] tracking-tight text-white text-balance lg:text-[46px]">
                 {study.title}
               </h1>
-              <p className="mt-5 max-w-[60ch] text-lg text-gray-300">{study.lede}</p>
+              <p className="mx-auto mt-5 max-w-[60ch] text-lg text-gray-300">{study.lede}</p>
             </div>
-            <div className="aspect-[3/2] overflow-hidden rounded-2xl border border-white/10">
+            <div className="mx-auto mt-10 aspect-[3/2] max-w-3xl overflow-hidden rounded-2xl border border-white/10">
               <img
                 src={study.image}
                 alt=""
@@ -180,7 +180,7 @@ export default function CaseStudyDetail({ study }: { study: CaseStudy }) {
 
       <section className="py-16">
         <div className="mx-auto max-w-7xl px-6">
-          <h2 className={`${H2} mb-6`}>{P.relatedTitle}</h2>
+          <h2 className={`${H2} mb-6 text-center`}>{P.relatedTitle}</h2>
           <div className="grid gap-6 sm:grid-cols-2">
             {related.map((s) => (
               <CaseStudyCard key={s.slug} study={s} />

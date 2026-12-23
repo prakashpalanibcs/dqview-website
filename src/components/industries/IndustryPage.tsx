@@ -28,7 +28,7 @@ function IndustryHero({ content }: { content: IndustryPageContent["hero"] }) {
         className="hero-glow bg-violet-600 bottom-1/4 right-1/4 animate-pulse-glow"
         style={{ animationDelay: "2s" }}
       />
-      <div className="relative z-10 max-w-6xl mx-auto px-6">
+      <div className="relative z-10 max-w-6xl mx-auto px-6 text-center">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -49,7 +49,7 @@ function IndustryHero({ content }: { content: IndustryPageContent["hero"] }) {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.3, duration: 0.8 }}
-          className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.08] text-white max-w-4xl mb-5"
+          className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.08] text-white max-w-4xl mx-auto mb-5"
         >
           {content.title}
           <span className="gradient-text">{content.titleHighlight}</span>
@@ -58,7 +58,7 @@ function IndustryHero({ content }: { content: IndustryPageContent["hero"] }) {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.5 }}
-          className="text-lg text-gray-300 max-w-3xl mb-8 leading-relaxed"
+          className="text-lg text-gray-300 max-w-3xl mx-auto mb-8 leading-relaxed"
         >
           {content.subtitle}
         </motion.p>
@@ -66,7 +66,7 @@ function IndustryHero({ content }: { content: IndustryPageContent["hero"] }) {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.7 }}
-          className="flex flex-col sm:flex-row gap-4"
+          className="flex flex-col sm:flex-row justify-center gap-4"
         >
           <a
             href={DEMO_URL}

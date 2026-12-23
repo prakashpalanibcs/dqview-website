@@ -52,7 +52,7 @@ export default function BlogFilterBar({
 
   return (
     <>
-      <div role="group" aria-label={BLOG_LISTING.topicFilterLabel} className="mb-6 flex flex-wrap gap-2.5">
+      <div role="group" aria-label={BLOG_LISTING.topicFilterLabel} className="mb-6 flex flex-wrap justify-center gap-2.5">
         <Chip
           label={BLOG_LISTING.allTopics}
           isActive={!filters.topic}
@@ -69,7 +69,7 @@ export default function BlogFilterBar({
       </div>
 
       {activeTopic && (
-        <div role="group" aria-label={`${activeTopic.label} sub-topics`} className="mb-6 flex flex-wrap gap-2.5">
+        <div role="group" aria-label={`${activeTopic.label} sub-topics`} className="mb-6 flex flex-wrap justify-center gap-2.5">
           <Chip
             label={`All ${activeTopic.label}`}
             isActive={!filters.subtopic}

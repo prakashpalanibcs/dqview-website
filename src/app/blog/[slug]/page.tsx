@@ -60,7 +60,7 @@ export default async function BlogPostRoute({
           </Link>
 
           {/* Header */}
-          <div className="mb-12">
+          <div className="mb-12 text-center">
             <span className="inline-block px-2.5 py-0.5 text-xs font-medium rounded-full bg-blue-500/10 text-blue-400 border border-blue-500/20 mb-4">
               {post.tag}
             </span>
@@ -70,7 +70,7 @@ export default async function BlogPostRoute({
             <p className="text-lg text-gray-400 leading-relaxed mb-6">
               {post.excerpt}
             </p>
-            <div className="flex items-center gap-4 text-sm text-gray-500">
+            <div className="flex items-center justify-center gap-4 text-sm text-gray-500">
               <span className="flex items-center gap-1.5">
                 <User className="w-4 h-4" />
                 {post.author}

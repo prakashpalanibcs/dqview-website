@@ -51,7 +51,7 @@ function BlogBrowser({ posts, filters }: { posts: BlogPostSummary[]; filters: Bl
     <>
       <section className="pb-16">
         <div className="mx-auto max-w-7xl px-6">
-          <h2 className="mb-6 text-3xl font-extrabold tracking-tight text-white">
+          <h2 className="mb-6 text-center text-3xl font-extrabold tracking-tight text-white">
             {BLOG_LISTING.topicsTitle}
           </h2>
           <BlogTopicTiles posts={posts} activeTopic={filters.topic} onSelect={selectTopicTile} />
@@ -61,7 +61,7 @@ function BlogBrowser({ posts, filters }: { posts: BlogPostSummary[]; filters: Bl
 
       <section id="all-articles" ref={articlesRef} className="scroll-mt-28 pb-20">
         <div className="mx-auto max-w-7xl px-6">
-          <h2 className="mb-5 text-3xl font-extrabold tracking-tight text-white">
+          <h2 className="mb-5 text-center text-3xl font-extrabold tracking-tight text-white">
             {BLOG_LISTING.articlesTitle}
           </h2>
           <BlogFilterBar
@@ -71,7 +71,7 @@ function BlogBrowser({ posts, filters }: { posts: BlogPostSummary[]; filters: Bl
             onFiltersChange={saveFiltersInAddress}
             onSearchChange={setSearchText}
           />
-          <p aria-live="polite" className="mb-5 text-sm text-gray-400">
+          <p aria-live="polite" className="mb-5 text-center text-sm text-gray-400">
             Showing {visiblePosts.length} of {matchingPosts.length}{" "}
             {matchingPosts.length === 1 ? "article" : "articles"}
           </p>

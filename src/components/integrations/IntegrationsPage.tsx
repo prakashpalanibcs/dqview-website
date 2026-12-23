@@ -39,19 +39,19 @@ function IntegrationsHero() {
       <div className="absolute inset-0 mesh-gradient" />
       <div className="hero-glow bg-blue-600 top-1/4 left-1/4 animate-pulse-glow" />
       <div className="hero-glow bg-violet-600 bottom-1/4 right-1/4 animate-pulse-glow" style={{ animationDelay: "2s" }} />
-      <div className="relative z-10 max-w-6xl mx-auto px-6">
+      <div className="relative z-10 max-w-6xl mx-auto px-6 text-center">
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 }}
           className="text-xs text-violet-300 font-bold tracking-[0.18em] uppercase mb-4">{hero.kick}</motion.div>
         <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.2 }}
           className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-orange-500/15 border border-orange-500/40 text-orange-200 text-xs font-semibold mb-6">{hero.badge}</motion.div>
         <motion.h1 initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.3, duration: 0.8 }}
-          className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.08] text-white max-w-4xl mb-5">
+          className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.08] text-white max-w-4xl mx-auto mb-5">
           {hero.title}<span className="gradient-text">{hero.titleHighlight}</span>
         </motion.h1>
         <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.5 }}
-          className="text-lg text-gray-300 max-w-3xl mb-8 leading-relaxed">{hero.subtitle}</motion.p>
+          className="text-lg text-gray-300 max-w-3xl mx-auto mb-8 leading-relaxed">{hero.subtitle}</motion.p>
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.7 }}
-          className="flex flex-col sm:flex-row gap-4 mb-10">
+          className="flex flex-col sm:flex-row justify-center gap-4 mb-10">
           <a href={DEMO_URL}
             className="group inline-flex items-center justify-center gap-2 px-7 py-3.5 text-sm font-semibold rounded-xl bg-gradient-to-r from-blue-500 to-violet-500 text-white hover:from-blue-400 hover:to-violet-400 transition-all shadow-2xl shadow-blue-500/25">
             Book a Demo<ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" /></a>
@@ -61,7 +61,7 @@ function IntegrationsHero() {
 
         {/* Connection Diagram */}
         <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1, duration: 0.7 }}
-          className="rounded-2xl bg-white/[0.04] border border-white/10 p-6 grid grid-cols-1 md:grid-cols-[1fr_auto_1fr] gap-5 items-center max-w-4xl">
+          className="rounded-2xl bg-white/[0.04] border border-white/10 p-6 grid grid-cols-1 md:grid-cols-[1fr_auto_1fr] gap-5 items-center max-w-4xl mx-auto">
           <div className="flex flex-col gap-2">
             {hero.diagramSources.map((source) => (
               <div key={source} className="bg-white/[0.05] border border-white/10 rounded-lg px-4 py-2.5 text-sm text-gray-200 text-center">

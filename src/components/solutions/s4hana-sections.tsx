@@ -335,8 +335,8 @@ export function S4HANAHero({ content }: { content: S4HeroContent }) {
         className="hero-glow bg-violet-600 bottom-1/4 left-1/4 animate-pulse-glow"
         style={{ animationDelay: "2s" }}
       />
-      <div className="relative z-10 max-w-6xl mx-auto px-6 grid lg:grid-cols-[7fr_5fr] gap-12 lg:gap-16 items-center">
-        <div>
+      <div className="relative z-10 max-w-6xl mx-auto px-6">
+        <div className="mx-auto max-w-4xl text-center">
           <motion.p
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
@@ -357,7 +357,7 @@ export function S4HANAHero({ content }: { content: S4HeroContent }) {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.16 }}
-            className="mt-6 max-w-xl text-lg text-gray-300 leading-relaxed"
+            className="mx-auto mt-6 max-w-2xl text-lg text-gray-300 leading-relaxed"
           >
             {content.lede}
           </motion.p>
@@ -365,7 +365,7 @@ export function S4HANAHero({ content }: { content: S4HeroContent }) {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.24 }}
-            className="mt-8 flex flex-wrap gap-3"
+            className="mt-8 flex flex-wrap justify-center gap-3"
           >
             <a
               href={`#${BOOK_ANCHOR}`}
@@ -407,6 +407,7 @@ export function S4HANAHero({ content }: { content: S4HeroContent }) {
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.2 }}
+          className="mx-auto mt-12 max-w-md"
         >
           <EccClock
             caption={content.clockCaption}
@@ -907,28 +908,33 @@ function ReadinessForm({ content }: { content: S4FormContent }) {
 export function S4HANAReadinessSection({ content }: { content: S4FormContent }) {
   return (
     <section id={BOOK_ANCHOR} className="relative py-20 lg:py-24 scroll-mt-24">
-      <div className="max-w-6xl mx-auto px-6 grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
-        <motion.div {...FADE_UP}>
+      <div className="max-w-6xl mx-auto px-6">
+        <motion.div {...FADE_UP} className="mx-auto max-w-3xl text-center">
           <h2 className="text-3xl sm:text-4xl font-bold text-white">
             {content.title}
             <span className="gradient-text">{content.titleHighlight}</span>
           </h2>
           <p className="mt-4 text-lg text-gray-400 leading-relaxed">{content.lede}</p>
-          <ul className="mt-8 border-t border-white/5">
-            {content.bullets.map((bullet) => (
-              <li key={bullet.title} className="border-b border-white/5 py-4 pl-8 relative">
-                <span className="absolute left-0 top-[26px] h-[3px] w-4 rounded bg-gradient-to-r from-blue-500 to-violet-500" />
-                <span className="font-semibold text-white">{bullet.title}</span>{" "}
-                <span className="text-gray-400">{bullet.description}</span>
-              </li>
-            ))}
-          </ul>
-          <p className="mt-6 text-sm text-gray-500">{content.assurance}</p>
         </motion.div>
 
-        <motion.div {...FADE_UP} transition={{ delay: 0.1 }}>
-          <ReadinessForm content={content} />
-        </motion.div>
+        <div className="mt-12 grid items-start gap-12 lg:grid-cols-2 lg:gap-16">
+          <motion.div {...FADE_UP}>
+            <ul className="border-t border-white/5">
+              {content.bullets.map((bullet) => (
+                <li key={bullet.title} className="border-b border-white/5 py-4 pl-8 relative">
+                  <span className="absolute left-0 top-[26px] h-[3px] w-4 rounded bg-gradient-to-r from-blue-500 to-violet-500" />
+                  <span className="font-semibold text-white">{bullet.title}</span>{" "}
+                  <span className="text-gray-400">{bullet.description}</span>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-6 text-sm text-gray-500">{content.assurance}</p>
+          </motion.div>
+
+          <motion.div {...FADE_UP} transition={{ delay: 0.1 }}>
+            <ReadinessForm content={content} />
+          </motion.div>
+        </div>
       </div>
     </section>
   );
@@ -942,7 +948,7 @@ export function S4HANAUrgencyStats({ content }: { content: S4StatsContent }) {
   return (
     <section className="relative py-16 lg:py-20">
       <div className="max-w-6xl mx-auto px-6">
-        <motion.h2 {...FADE_UP} className="text-3xl sm:text-4xl font-bold text-white max-w-2xl">
+        <motion.h2 {...FADE_UP} className="text-3xl sm:text-4xl font-bold text-white max-w-2xl mx-auto text-center">
           {content.title}
           <span className="gradient-text">{content.titleHighlight}</span>
         </motion.h2>
@@ -953,10 +959,10 @@ export function S4HANAUrgencyStats({ content }: { content: S4StatsContent }) {
               key={stat.label}
               {...FADE_UP}
               transition={{ delay: index * 0.08 }}
-              className="py-7 md:px-8 md:first:pl-0 border-b md:border-b-0 border-white/5 md:border-l md:first:border-l-0 md:border-white/5"
+              className="py-7 text-center md:px-8 border-b md:border-b-0 border-white/5 md:border-l md:first:border-l-0 md:border-white/5"
             >
               <div className="text-4xl lg:text-5xl font-extrabold gradient-text">{stat.value}</div>
-              <p className="mt-3 text-[15px] text-gray-300 leading-relaxed max-w-[30ch]">
+              <p className="mt-3 text-[15px] text-gray-300 leading-relaxed max-w-[30ch] mx-auto">
                 {stat.label}
               </p>
               <cite className="mt-2.5 block text-xs not-italic text-gray-600">{stat.source}</cite>
@@ -964,7 +970,7 @@ export function S4HANAUrgencyStats({ content }: { content: S4StatsContent }) {
           ))}
         </div>
 
-        <motion.p {...FADE_UP} className="mt-10 max-w-3xl text-lg text-gray-400 leading-relaxed">
+        <motion.p {...FADE_UP} className="mx-auto mt-10 max-w-3xl text-center text-lg text-gray-400 leading-relaxed">
           {content.bridge}{" "}
           <span className="font-semibold text-white">{content.bridgeEmphasis}</span>
         </motion.p>
@@ -982,7 +988,7 @@ export function S4HANADataPath({ content }: { content: S4PathContent }) {
     <section id={PATH_ANCHOR} className="relative py-20 lg:py-24 scroll-mt-24">
       <div className="absolute inset-0 bg-gradient-to-b from-transparent via-blue-500/[0.02] to-transparent" />
       <div className="relative max-w-6xl mx-auto px-6">
-        <motion.div {...FADE_UP} className="max-w-3xl">
+        <motion.div {...FADE_UP} className="mx-auto max-w-3xl text-center">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-violet-500/10 text-violet-400 text-xs font-medium mb-4 border border-violet-500/20">
             <Clock className="w-3.5 h-3.5" />
             {content.badge}
@@ -996,8 +1002,13 @@ export function S4HANADataPath({ content }: { content: S4PathContent }) {
 
         <div className="mt-12 grid gap-x-5 gap-y-8 sm:grid-cols-2 lg:grid-cols-4 xl:grid-cols-7">
           {content.stages.map((stage, index) => (
-            <motion.div key={stage.title} {...FADE_UP} transition={{ delay: index * 0.05 }}>
-              <div className="flex h-11 w-11 items-center justify-center rounded-full border-2 border-violet-500 bg-background text-base font-extrabold text-white">
+            <motion.div
+              key={stage.title}
+              {...FADE_UP}
+              transition={{ delay: index * 0.05 }}
+              className="text-center"
+            >
+              <div className="mx-auto flex h-11 w-11 items-center justify-center rounded-full border-2 border-violet-500 bg-background text-base font-extrabold text-white">
                 {index + 1}
               </div>
               <h3 className="mt-4 text-base font-bold text-white leading-snug">{stage.title}</h3>
@@ -1026,7 +1037,7 @@ export function S4HANAApproaches({ content }: { content: S4ApproachesContent }) 
   return (
     <section className="relative py-20 lg:py-24">
       <div className="max-w-6xl mx-auto px-6">
-        <motion.div {...FADE_UP} className="max-w-3xl">
+        <motion.div {...FADE_UP} className="mx-auto max-w-3xl text-center">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-500/10 text-blue-400 text-xs font-medium mb-4 border border-blue-500/20">
             {content.badge}
           </div>
@@ -1038,7 +1049,12 @@ export function S4HANAApproaches({ content }: { content: S4ApproachesContent }) 
 
         <div className="mt-12 grid gap-7 md:grid-cols-3">
           {content.items.map((item, index) => (
-            <motion.div key={item.name} {...FADE_UP} transition={{ delay: index * 0.08 }}>
+            <motion.div
+              key={item.name}
+              {...FADE_UP}
+              transition={{ delay: index * 0.08 }}
+              className="text-center"
+            >
               <div
                 className="h-[3px] w-full rounded"
                 style={{ backgroundColor: item.color }}
@@ -1080,13 +1096,13 @@ export function S4HANAScaleProof({ content }: { content: S4ScaleContent }) {
       <div className="relative max-w-6xl mx-auto px-6">
         <motion.div
           {...FADE_UP}
-          className="grid gap-6 border-b border-white/5 pb-10 lg:grid-cols-[1.2fr_1fr] lg:items-end"
+          className="border-b border-white/5 pb-10 text-center"
         >
-          <h2 className="text-3xl sm:text-4xl font-bold text-white max-w-[20ch]">
+          <h2 className="text-3xl sm:text-4xl font-bold text-white max-w-3xl mx-auto">
             {content.title}
             <span className="gradient-text">{content.titleHighlight}</span>
           </h2>
-          <p className="text-[17px] text-gray-400 leading-relaxed">{content.lede}</p>
+          <p className="mx-auto mt-4 max-w-2xl text-[17px] text-gray-400 leading-relaxed">{content.lede}</p>
         </motion.div>
 
         <div className="mt-10 grid gap-5 lg:grid-cols-[1.25fr_1fr]">
@@ -1125,14 +1141,14 @@ export function S4HANAScaleProof({ content }: { content: S4ScaleContent }) {
           </div>
         </div>
 
-        <motion.div {...FADE_UP} className="mt-10 flex flex-wrap items-baseline gap-x-10 gap-y-3">
+        <motion.div {...FADE_UP} className="mt-10 flex flex-wrap items-baseline justify-center gap-x-10 gap-y-3">
           {content.outcomes.map((outcome) => (
             <div key={outcome.label} className="flex items-baseline gap-2.5">
               <span className="text-2xl font-extrabold gradient-text">{outcome.value}</span>
               <span className="text-[15px] text-gray-400">{outcome.label}</span>
             </div>
           ))}
-          <p className="w-full text-xs text-gray-600">{content.outcomesSource}</p>
+          <p className="w-full text-center text-xs text-gray-600">{content.outcomesSource}</p>
         </motion.div>
       </div>
     </section>

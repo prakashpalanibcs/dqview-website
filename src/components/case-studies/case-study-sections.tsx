@@ -1,3 +1,4 @@
+import type { ReactElement } from "react";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import {
@@ -16,10 +17,10 @@ export interface Crumb {
   href?: string;
 }
 
-export function CaseStudyBreadcrumb({ items }: { items: Crumb[] }) {
+export function CaseStudyBreadcrumb({ items }: { items: Crumb[] }): ReactElement {
   return (
     <nav aria-label="Breadcrumb" className="text-sm text-gray-400">
-      <ol className="flex flex-wrap items-center gap-x-2 gap-y-1">
+      <ol className="flex flex-wrap items-center justify-center gap-x-2 gap-y-1">
         {items.map((item, i) => (
           <li key={item.label} className="flex items-center gap-2">
             {i > 0 && (
