@@ -6,6 +6,10 @@ metaDescription: "Masking SAP data for non-production: static vs dynamic, which 
 tag: "Data Protection"
 author: "Prakash Palani"
 slug: "sap-data-masking"
+topic: "data-security-privacy"
+subtopic: "masking-by-system"
+teams: ["security-compliance"]
+publishedAt: "2026-09-23"
 ---
 
 **The short answer.** Masking SAP data for non-production means changing the data itself so it is realistic but no longer reveals real information. It applies to the fields that carry personal and sensitive data across customer, vendor, employee, payroll, and bank records. Good masking meets three tests: it is consistent, so the same value is masked the same way everywhere and relationships survive; it is realistic, so the data still behaves correctly in testing; and it is irreversible, so the original cannot be recovered. This is distinct from dynamic masking, which hides data at the screen and leaves the underlying records untouched.

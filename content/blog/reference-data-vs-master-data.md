@@ -5,6 +5,10 @@ metaDescription: "Master data is your core business entities; reference data is 
 tag: "Master Data"
 author: "Prakash Palani"
 slug: "reference-data-vs-master-data"
+topic: "master-data"
+subtopic: "master-data-fundamentals"
+teams: ["data-governance-teams"]
+publishedAt: "2026-09-04"
 ---
 
 **The short answer.** Master data is the core business entities you transact on, customers, products, vendors, employees. Reference data is the smaller, slower-changing lists that classify and categorise them, country codes, currencies, units of measure, status codes. Master data is unique per entity and changes constantly; reference data is a shared, standardised set of allowed values. Both need governance, but in different ways.

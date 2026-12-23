@@ -5,6 +5,10 @@ metaDescription: "Tokenization is reversible via a vault; masking is generally i
 tag: "Data Protection"
 author: "Prakash Palani"
 slug: "tokenization-vs-masking"
+topic: "data-security-privacy"
+subtopic: "masking-fundamentals"
+teams: ["security-compliance"]
+publishedAt: "2026-09-16"
 ---
 
 **The short answer.** The core difference is reversibility. Tokenization replaces sensitive data with a token and keeps the original safely in a vault, so authorised systems can retrieve it later. Masking replaces sensitive data with a realistic substitute and is generally irreversible, so the original is gone. Use tokenization when you need to recover the real value, such as payment processing. Use masking when you need realistic but disposable data, such as populating test environments. The decision is really about whether you will ever need the original back.

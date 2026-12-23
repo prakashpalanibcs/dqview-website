@@ -6,6 +6,10 @@ metaDescription: "Load sequencing is the order you migrate data objects: referen
 tag: "Data Migration"
 author: "Prakash Palani"
 slug: "data-migration-load-sequencing"
+topic: "sap-transformation"
+subtopic: "testing-cutover-reconciliation"
+teams: ["it-data-engineering"]
+publishedAt: "2026-09-23"
 ---
 
 **The short answer.** Load sequencing is the order in which you migrate data objects, and it matters because data has dependencies. A sales order cannot load if its customer does not exist yet; a purchase order needs its vendor and material already in place. The rule is to map the referential dependency chain first, then load in that order: reference data, then master data, then transactional data, checking referential integrity after each layer. Get the order wrong and loads fail or, worse, succeed while leaving orphaned records behind.

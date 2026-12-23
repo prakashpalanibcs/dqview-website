@@ -4,6 +4,10 @@ excerpt: "Data masking replaces sensitive values but can be reversible; anonymiz
 tag: "Data Protection"
 author: "Prakash Palani"
 slug: "data-masking-vs-anonymization"
+topic: "data-security-privacy"
+subtopic: "masking-fundamentals"
+teams: ["security-compliance"]
+publishedAt: "2026-09-04"
 ---
 
 **The short answer.** Data masking replaces sensitive values with realistic substitutes while keeping the data usable, and it can be reversible for authorised users. Anonymization irreversibly transforms data so individuals can never be re-identified. The practical difference is reversibility: masked data often still counts as personal data under GDPR, while properly anonymized data falls outside it. Masking suits testing where realism matters; anonymization suits sharing where identity must be permanently removed.

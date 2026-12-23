@@ -6,6 +6,10 @@ metaDescription: "Master data harmonization reconciles data from multiple system
 tag: "Master Data"
 author: "Prakash Palani"
 slug: "master-data-harmonization"
+topic: "master-data"
+subtopic: "master-data-fundamentals"
+teams: ["data-governance-teams"]
+publishedAt: "2026-09-04"
 ---
 
 **The short answer.** Master data harmonization is the process of reconciling master data from multiple systems into a single, consistent version, so that the same customer, product, or vendor means the same thing everywhere. The challenge is doing it without breaking the transactions that point to the old records. The safe approach is to build golden records, then re-point transactions to them rather than simply deleting duplicates.

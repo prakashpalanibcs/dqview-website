@@ -6,6 +6,10 @@ metaDescription: "Fuzzy duplicates erode efficiency and derail S/4HANA migration
 tag: "Data Quality"
 author: "Prakash Palani"
 slug: "fuzzy-duplicate-detection-sap-master-data-dekorvai"
+topic: "master-data"
+subtopic: "duplicates-deduplication"
+teams: ["procurement", "data-governance-teams"]
+publishedAt: "2026-03-17"
 ---
 
 ## The Problem Hiding in Plain Sight

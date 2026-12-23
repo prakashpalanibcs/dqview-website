@@ -6,6 +6,10 @@ metaDescription: "A SAP data migration strategy decides what moves, what is left
 tag: "SAP Migration"
 author: "Prakash Palani"
 slug: "sap-data-migration-strategy"
+topic: "sap-transformation"
+subtopic: "planning-cost-risk"
+teams: ["programme-leadership"]
+publishedAt: "2026-09-16"
 ---
 
 **The short answer.** A SAP data migration strategy is the plan you build before choosing a tool: what data moves, what gets left behind, how it will be cleaned and transformed, how you will prove it worked, and in what sequence. The most common mistake is starting with the tool and treating strategy as an afterthought. A good strategy is data-first and decision-led, and it is what keeps a migration from expanding to consume whatever time was not planned for it.

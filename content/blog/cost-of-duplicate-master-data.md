@@ -5,6 +5,10 @@ metaDescription: "Duplicate master records inflate inventory, split vendor spend
 tag: "Master Data"
 author: "Prakash Palani"
 slug: "cost-of-duplicate-master-data"
+topic: "master-data"
+subtopic: "duplicates-deduplication"
+teams: ["procurement", "supply-chain-manufacturing"]
+publishedAt: "2026-10-12"
 ---
 
 **The short answer.** A duplicate master record is not one bad row. It is inflated inventory, purchasing power split across records that should be one, conflicting customer statements, wrong credit decisions, and reports that quietly disagree. Because the damage is spread across every process that touches the record, duplicates are among the most expensive data problems an organisation carries and among the least visible on any budget line.

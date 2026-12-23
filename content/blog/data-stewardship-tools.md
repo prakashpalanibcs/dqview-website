@@ -6,6 +6,10 @@ metaDescription: "A data steward monitors quality and makes judgement calls for 
 tag: "Data Quality"
 author: "Prakash Palani"
 slug: "data-stewardship-tools"
+topic: "data-quality"
+subtopic: "data-governance"
+teams: ["data-governance-teams"]
+publishedAt: "2026-10-27"
 ---
 
 **The short answer.** A data steward looks after a domain of data day to day: watching its quality, resolving problems, applying the standards its owner sets, and deciding the borderline cases tools cannot. Data stewardship tools should make that job workable at scale. In practice a steward needs five things: visibility of quality by domain, rules that test the standard automatically, a way to see and work through the records that fail, approval steps for consequential changes such as merging duplicates, and a record of what changed and why.

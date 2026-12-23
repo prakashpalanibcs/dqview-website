@@ -6,6 +6,10 @@ metaDescription: "Fixed asset migration to S/4HANA is a legacy data transfer of 
 tag: "SAP S/4HANA Migration"
 author: "Prakash Palani"
 slug: "fixed-asset-migration-s4hana"
+topic: "sap-transformation"
+subtopic: "migration-objects"
+teams: ["finance"]
+publishedAt: "2026-11-10"
 ---
 
 **The short answer.** Fixed asset migration to S/4HANA is a legacy data transfer: asset master records plus their accumulated acquisition and production costs and accumulated depreciation, taken as of a transfer date. SAP's migration object for fixed assets requires the last posted depreciation period from the legacy system for each asset, an offsetting account defined for the transfer, and reconciliation against the legacy system afterwards. For asset accountants, the key decisions are the transfer date, whether the transfer is at year-end or mid-year, and how depreciation for the transfer year is handled.

@@ -6,6 +6,10 @@ metaDescription: "Post go-live data validation catches what rehearsals cannot. W
 tag: "SAP Migration"
 author: "Prakash Palani"
 slug: "post-go-live-data-validation"
+topic: "sap-transformation"
+subtopic: "testing-cutover-reconciliation"
+teams: ["qa-testing"]
+publishedAt: "2026-10-27"
 ---
 
 **The short answer.** Post go-live data validation is what business users do in the first weeks on S/4HANA to confirm the migrated data holds up under real work: orders, purchases, invoices and payment runs at real volume. It catches the problems no rehearsal could, because real transactions exercise combinations no test script covered. The first 30 days work best with a short list of checks per team, a fast route for reporting issues, and a clear handover of data ownership from the project to the people who will maintain it.

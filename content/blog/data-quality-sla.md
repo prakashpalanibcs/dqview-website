@@ -5,6 +5,10 @@ metaDescription: "A data quality SLA states the standard, owner, measurement and
 tag: "Data Quality"
 author: "Prakash Palani"
 slug: "data-quality-sla"
+topic: "data-quality"
+subtopic: "data-governance"
+teams: ["data-governance-teams"]
+publishedAt: "2026-10-12"
 ---
 
 **The short answer.** A data quality SLA is an agreement that states what standard a data set must meet, who is accountable for it, how it is measured, and what happens when it falls below. It turns data quality from a shared aspiration into a commitment someone owns. The practical ingredients are a defined scope, metrics tied to quality dimensions, thresholds set by business impact, an owner, a measurement cadence, and a defined response when a threshold is breached.

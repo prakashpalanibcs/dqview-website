@@ -6,6 +6,10 @@ metaDescription: "The six data quality dimensions, completeness, accuracy, consi
 tag: "Data Quality"
 author: "Prakash Palani"
 slug: "data-quality-dimensions"
+topic: "data-quality"
+subtopic: "data-quality-fundamentals"
+teams: ["data-governance-teams"]
+publishedAt: "2026-09-04"
 ---
 
 **The short answer.** The six core data quality dimensions are completeness, accuracy, consistency, validity, uniqueness, and timeliness. Completeness asks if the data is all there; accuracy if it is correct; consistency if it agrees across systems; validity if it follows the rules; uniqueness if there are no duplicates; and timeliness if it is current. Together they give you a structured way to measure and talk about whether data is fit for use.

@@ -6,6 +6,10 @@ metaDescription: "Data profiling techniques reveal what your data really contain
 tag: "Data Quality"
 author: "Prakash Palani"
 slug: "data-profiling-techniques"
+topic: "data-quality"
+subtopic: "data-profiling"
+teams: ["data-governance-teams"]
+publishedAt: "2026-11-10"
 ---
 
 **The short answer.** Data profiling techniques are the methods used to examine data and discover what it actually contains. The core ones are column profiling (completeness, value ranges, frequencies), pattern analysis (formats and structures), cross-column analysis (how fields relate within a record), cross-table analysis (whether references between tables hold), and duplicate detection. Business analysts can use them to replace assumptions about data with measured facts, and to decide which quality rules are worth writing.

@@ -6,6 +6,10 @@ metaDescription: "In S/4HANA, customers and vendors become Business Partners via
 tag: "SAP Migration"
 author: "Prakash Palani"
 slug: "business-partner-conversion-s4hana"
+topic: "sap-transformation"
+subtopic: "migration-objects"
+teams: ["finance", "procurement"]
+publishedAt: "2026-09-16"
 ---
 
 **The short answer.** In S/4HANA, customers and vendors no longer exist as separate master records you create directly. Everything runs through the Business Partner, a single object that can play a customer role, a vendor role, or both. Customer/Vendor Integration (CVI) is the mechanism that converts your existing ECC customers and vendors into Business Partners, and keeps them synchronised with the classic tables in the background. CVI conversion is mandatory before a system conversion, and its hardest part is not the technical run. It is cleaning up the customer and vendor data first.

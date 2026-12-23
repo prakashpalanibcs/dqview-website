@@ -6,6 +6,10 @@ metaDescription: "Greenfield rebuilds, Brownfield converts, Bluefield selectivel
 tag: "SAP Migration"
 author: "Prakash Palani"
 slug: "greenfield-brownfield-bluefield"
+topic: "sap-transformation"
+subtopic: "migration-paths-programmes"
+teams: ["programme-leadership"]
+publishedAt: "2026-09-04"
 ---
 
 **The short answer.** Greenfield rebuilds S/4HANA from scratch with redesigned processes. Brownfield converts your existing ECC system in place, keeping customisations and history. Bluefield, also called selective data transition, sits between the two: a new system, but with selected data and configuration carried across. The right choice depends on your goals, process complexity, and data strategy, and whichever you pick, data quality shapes the outcome.

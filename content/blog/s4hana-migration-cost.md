@@ -5,6 +5,10 @@ metaDescription: "Most S/4HANA budgets miss the data line. Why data cost cannot 
 tag: "SAP Migration"
 author: "Prakash Palani"
 slug: "s4hana-migration-cost"
+topic: "sap-transformation"
+subtopic: "planning-cost-risk"
+teams: ["finance", "programme-leadership"]
+publishedAt: "2026-10-12"
 ---
 
 **The short answer.** Most S/4HANA migration budgets model licences, infrastructure, partner fees and testing. The line that is routinely missed is data: profiling it, cleaning it, converting customers and vendors to Business Partners, and proving the result reconciles. Industry research consistently finds the majority of S/4HANA projects exceed budget, and inadequate data planning is named repeatedly as a root cause. The practical fix is to size the data work from evidence before the budget is signed, not after.

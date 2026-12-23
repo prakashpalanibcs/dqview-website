@@ -5,6 +5,10 @@ metaDescription: "Data profiling tools compared: quality platforms, standalone a
 tag: "Data Quality"
 author: "Prakash Palani"
 slug: "data-profiling-tools"
+topic: "data-quality"
+subtopic: "data-profiling"
+teams: ["data-governance-teams"]
+publishedAt: "2026-09-23"
 ---
 
 **The short answer.** Data profiling tools fall into three rough groups: profiling built into broader data quality platforms, standalone or open-source profiling libraries, and profiling embedded in data catalogues or observability tools. They differ most in depth of analysis, whether profiling is continuous or one-off, and whether they connect to remediation. The right choice depends on whether you want a one-time assessment or ongoing visibility, and whether you need to act on findings within the same platform or hand them elsewhere.

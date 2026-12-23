@@ -6,6 +6,10 @@ metaDescription: "Open PO migration moves purchase orders not yet delivered and 
 tag: "SAP Migration"
 author: "Prakash Palani"
 slug: "open-po-migration-s4hana"
+topic: "sap-transformation"
+subtopic: "migration-objects"
+teams: ["procurement"]
+publishedAt: "2026-10-27"
 ---
 
 **The short answer.** Open PO migration moves purchase orders that are still in progress from ECC into S/4HANA, using the Migration Cockpit object for open purchase orders, which only accepts items not yet fully delivered and invoiced. For procurement teams the critical work happens before the move: closing purchase orders where goods arrived without an invoice or an invoice arrived without the goods, because SAP requires GR/IR clearing accounts to be balanced by the migration key date. Every open PO also depends on its supplier and material already existing in S/4HANA.

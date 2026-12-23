@@ -5,6 +5,10 @@ metaTitle: "Data Quality Operations for S/4 Transformations"
 tag: "Data Quality"
 author: "Prakash Palani"
 slug: "data-quality-ops-s4-transformations"
+topic: "sap-transformation"
+subtopic: "data-preparation"
+teams: ["programme-leadership", "data-governance-teams"]
+publishedAt: "2026-03-08"
 ---
 ## The Core Insight
 

@@ -5,6 +5,10 @@ metaDescription: "The SAP Migration Cockpit is the standard tool for loading dat
 tag: "SAP Migration"
 author: "Prakash Palani"
 slug: "sap-migration-cockpit"
+topic: "sap-transformation"
+subtopic: "tools-cockpit-vendor-selection"
+teams: ["it-data-engineering"]
+publishedAt: "2026-09-04"
 ---
 
 **The short answer.** The SAP Migration Cockpit is SAP's standard tool for loading data into S/4HANA. It provides predefined migration objects, lets you create migration projects, and moves data in through staging tables or direct transfer, with simulation before the load. In current releases it is delivered as the Migrate Your Data Fiori app, the successor to the older LTMC transaction. It validates data at load time, but it does not cleanse data, so preparation happens upstream.

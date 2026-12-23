@@ -5,6 +5,10 @@ metaDescription: "S/4HANA data migration with the Migration Cockpit step by step
 tag: "SAP Migration"
 author: "Prakash Palani"
 slug: "s4hana-data-migration-dmc"
+topic: "sap-transformation"
+subtopic: "tools-cockpit-vendor-selection"
+teams: ["it-data-engineering"]
+publishedAt: "2026-09-04"
 ---
 
 **The short answer.** Migrating data to S/4HANA with the Migration Cockpit follows a clear path: create a migration project, select the standard migration objects you need, provide your data through staging tables, then simulate, validate, and load. The Cockpit handles the load into S/4HANA. What it does not do is clean your data first, so the real work happens upstream: profiling, cleansing, and transforming data before it reaches the Cockpit.

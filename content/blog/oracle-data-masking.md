@@ -6,6 +6,10 @@ metaDescription: "Oracle Data Redaction masks at runtime without changing stored
 tag: "Data Masking"
 author: "Prakash Palani"
 slug: "oracle-data-masking"
+topic: "data-security-privacy"
+subtopic: "masking-by-system"
+teams: ["security-compliance", "it-data-engineering"]
+publishedAt: "2026-11-10"
 ---
 
 **The short answer.** Oracle offers two different approaches to masking sensitive data. Oracle Data Redaction masks data dynamically at runtime without changing what is stored, and Oracle describes it as typically used on production databases. Oracle Data Masking and Subsetting performs static masking, permanently replacing sensitive data with realistic values, and is used to create safe copies for non-production environments. Oracle's own guidance is that in-database masking should not be performed on production databases. For test environments, the static approach is the relevant one.

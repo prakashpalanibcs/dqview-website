@@ -6,6 +6,10 @@ metaDescription: "GDPR does not mandate masking by name but requires protecting 
 tag: "Compliance"
 author: "Prakash Palani"
 slug: "gdpr-data-masking-requirements"
+topic: "data-security-privacy"
+subtopic: "regulation-compliance"
+teams: ["security-compliance"]
+publishedAt: "2026-09-16"
 ---
 
 **The short answer.** GDPR does not mandate data masking by name, but it does require appropriate technical measures to protect personal data, and masking is one of the recognised ways to meet that. The key nuance: masking that can be reversed may still count as personal data and stay within GDPR's scope, while data that is genuinely and irreversibly anonymised generally falls outside it. For non-production environments, masking sensitive personal data is a practical way to reduce risk and support compliance, as long as you understand which category your result falls into.

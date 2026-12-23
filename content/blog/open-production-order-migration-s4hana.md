@@ -6,6 +6,10 @@ metaDescription: "Open production orders migrate to S/4HANA with Created or Rele
 tag: "SAP S/4HANA Migration"
 author: "Prakash Palani"
 slug: "open-production-order-migration-s4hana"
+topic: "sap-transformation"
+subtopic: "migration-objects"
+teams: ["supply-chain-manufacturing"]
+publishedAt: "2026-11-10"
 ---
 
 **The short answer.** Open production order migration carries orders that are still in progress on the shop floor from ECC into S/4HANA, so production can continue without re-entering work. SAP's open production order migration object supports orders with status Created or Released, but after migration every order has status Created, which means planners must release them again in S/4HANA. Each order also depends on its material, production version, bill of materials and routing already existing in the target, and on the sales order for make-to-order production.

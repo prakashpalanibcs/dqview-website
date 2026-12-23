@@ -5,6 +5,10 @@ metaDescription: "Fuzzy duplicate detection finds near-duplicate SAP master data
 tag: "Master Data"
 author: "Prakash Palani"
 slug: "fuzzy-duplicate-detection-sap"
+topic: "master-data"
+subtopic: "duplicates-deduplication"
+teams: ["data-governance-teams"]
+publishedAt: "2026-09-16"
 ---
 
 **The short answer.** Fuzzy duplicate detection finds records that represent the same real-world thing but are not identical, the same material entered as "Hex Bolt M10x50" and "Hexagonal Bolt M10 x 50mm". Exact-match checks miss these; fuzzy matching catches them by measuring how similar records are, using techniques like Levenshtein distance, Jaro-Winkler, and phonetic encoding. In SAP master data, this matters enormously, because near-duplicate materials, customers, and vendors inflate stock, split spend, and break reporting, and they block a clean migration to S/4HANA.

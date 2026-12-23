@@ -6,6 +6,10 @@ metaDescription: "Purchasing info records hold supplier-material prices and term
 tag: "SAP S/4HANA Migration"
 author: "Prakash Palani"
 slug: "purchasing-info-record-migration-s4hana"
+topic: "sap-transformation"
+subtopic: "migration-objects"
+teams: ["procurement"]
+publishedAt: "2026-11-10"
 ---
 
 **The short answer.** A purchasing info record holds the agreed purchasing terms between a supplier and a material, such as prices, conditions and delivery details, typically for a purchasing organisation. SAP provides a migration object for purchasing info records with conditions, and lists it among the prerequisites for open purchase order migration. For procurement teams, info records matter because purchase orders draw on them: wrong prices or outdated terms in migrated info records become wrong purchase orders from the first day in S/4HANA.

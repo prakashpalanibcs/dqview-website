@@ -5,6 +5,10 @@ metaDescription: "A pre-migration data quality checklist for S/4HANA: profiled, 
 tag: "SAP Migration"
 author: "Prakash Palani"
 slug: "pre-migration-data-quality-checklist"
+topic: "sap-transformation"
+subtopic: "planning-cost-risk"
+teams: ["it-data-engineering"]
+publishedAt: "2026-09-16"
 ---
 
 **The short answer.** Before you migrate to S/4HANA, your data should pass a readiness checklist: profiled so you know its true state, de-duplicated into trusted records, complete on the fields the target needs, valid against the target's rules, mapped to the new model, safe in non-production, and reconcilable so you can prove the result. Working through this before cutover is what turns a stressful migration into a predictable one.

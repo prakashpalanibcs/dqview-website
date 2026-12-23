@@ -6,6 +6,10 @@ metaDescription: "Business glossary tools store agreed definitions of business t
 tag: "Data Quality"
 author: "Prakash Palani"
 slug: "business-glossary-tools"
+topic: "data-quality"
+subtopic: "data-governance"
+teams: ["data-governance-teams"]
+publishedAt: "2026-10-27"
 ---
 
 **The short answer.** A business glossary is the agreed list of what your business terms mean: what counts as an active customer, a net sale, a valid supplier. Business glossary tools store those definitions, assign owners, and ideally link each term to the data and rules that implement it. The tool matters less than the agreement behind it. The real work is getting finance, sales and operations to settle on one definition per term, and the real payoff is that reports stop disagreeing because everyone is finally counting the same thing.

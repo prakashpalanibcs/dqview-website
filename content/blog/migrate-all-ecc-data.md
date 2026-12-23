@@ -5,6 +5,10 @@ metaDescription: "Migrating all your ECC data inflates cost, effort and risk. Th
 tag: "SAP Migration"
 author: "Prakash Palani"
 slug: "migrate-all-ecc-data"
+topic: "sap-transformation"
+subtopic: "planning-cost-risk"
+teams: ["programme-leadership"]
+publishedAt: "2026-09-16"
 ---
 
 **The short answer.** No, you almost certainly should not migrate all your ECC data. Migrating everything inflates cost, effort, and risk while dragging years of duplicates and dead records into your clean new system. The better approach is selective: migrate the master and open transactional data the business genuinely needs, archive history that must be retained but not live, and leave behind what serves no purpose. Deciding what not to move is one of the most valuable decisions in a migration.

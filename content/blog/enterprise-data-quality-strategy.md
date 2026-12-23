@@ -5,6 +5,10 @@ metaDescription: "A data quality strategy is six decisions, not a long document:
 tag: "Data Quality"
 author: "Prakash Palani"
 slug: "enterprise-data-quality-strategy"
+topic: "data-quality"
+subtopic: "business-case-strategy"
+teams: ["programme-leadership"]
+publishedAt: "2026-10-12"
 ---
 
 **The short answer.** An enterprise data quality strategy is a short set of decisions, not a long document: which data matters most, what standard each domain must meet, who owns it, how quality is measured and reported, how problems get fixed and prevented, and how the whole thing is funded and sequenced. Strategies fail when they try to cover everything at once. The ones that work start narrow on high-impact data, prove the pattern, and extend.

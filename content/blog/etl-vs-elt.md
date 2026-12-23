@@ -6,6 +6,10 @@ metaDescription: "ETL transforms data before loading; ELT loads raw data and tra
 tag: "ETL"
 author: "Prakash Palani"
 slug: "etl-vs-elt"
+topic: "data-integration"
+subtopic: "etl"
+teams: ["it-data-engineering"]
+publishedAt: "2026-11-10"
 ---
 
 **The short answer.** ETL and ELT both move data from source systems into a target, but they differ in when the data is transformed. ETL (extract, transform, load) cleans, reshapes and validates data before it reaches the target. ELT (extract, load, transform) loads raw data first and transforms it inside the target, usually a cloud data warehouse. ELT suits analytics, where raw data is useful and the warehouse has the compute to reshape it. ETL suits any target that will reject or be damaged by bad data, such as an ERP like SAP S/4HANA, where records must be correct before they land.

@@ -5,6 +5,10 @@ metaDescription: "Data quality is fitness for purpose at a point in time. Data i
 tag: "Data Quality"
 author: "Prakash Palani"
 slug: "data-integrity-vs-data-quality"
+topic: "data-quality"
+subtopic: "data-quality-fundamentals"
+teams: ["data-governance-teams"]
+publishedAt: "2026-10-12"
 ---
 
 **The short answer.** Data quality is whether data is fit for its purpose, measured across dimensions such as completeness, accuracy and consistency. Data integrity is whether data stays correct, complete and trustworthy across its whole life, including the relationships between records and the controls that protect it in transit and at rest. Quality is a property you measure at a point in time. Integrity is a property you preserve over time and through movement. Most organisations need both and discuss only one.

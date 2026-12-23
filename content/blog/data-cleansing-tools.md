@@ -5,6 +5,10 @@ metaDescription: "Data cleansing tools from spreadsheets to enterprise platforms
 tag: "Data Quality"
 author: "Prakash Palani"
 slug: "data-cleansing-tools"
+topic: "data-quality"
+subtopic: "data-quality-tools"
+teams: ["data-governance-teams"]
+publishedAt: "2026-09-23"
 ---
 
 **The short answer.** Data cleansing tools range from spreadsheets and scripts, which work until volume or repetition defeats them, to dedicated platforms that profile, standardise, de-duplicate, and validate at enterprise scale. The step up is usually forced by one of three things: volume that breaks manual methods, the need to repeat cleansing reliably rather than once, or a migration that holds data to a stricter standard. The deciding capabilities are profiling, fuzzy matching for near-duplicates, and whether cleansing can run continuously rather than as a one-off.

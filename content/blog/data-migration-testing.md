@@ -6,6 +6,10 @@ metaDescription: "Data migration testing proves data moved completely and accura
 tag: "SAP Migration"
 author: "Prakash Palani"
 slug: "data-migration-testing"
+topic: "sap-transformation"
+subtopic: "testing-cutover-reconciliation"
+teams: ["qa-testing"]
+publishedAt: "2026-09-04"
 ---
 
 **The short answer.** Data migration testing is how you prove a migration actually worked, that the data moved completely, accurately, and without breaking the relationships between records. It combines pre-migration profiling, validation during the load, and reconciliation afterward that compares the target against the source. A migration is not finished when the load completes; it is finished when testing proves the result is correct.

@@ -6,6 +6,10 @@ metaDescription: "SQL Server Dynamic Data Masking hides values in query results 
 tag: "Data Masking"
 author: "Prakash Palani"
 slug: "sql-server-data-masking"
+topic: "data-security-privacy"
+subtopic: "masking-by-system"
+teams: ["security-compliance", "it-data-engineering"]
+publishedAt: "2026-11-10"
 ---
 
 **The short answer.** SQL Server has a built-in feature called Dynamic Data Masking that hides sensitive values in query results for users without the right permissions. Microsoft's documentation is clear that the data in the database is not changed, that users with CONTROL permissions can still see the originals, and that the feature should not be used alone to protect data from users running ad hoc queries. That makes it useful for limiting exposure in live applications but not a way to protect copies of production data used in test and development, where static masking, which changes the data in the copy itself, is the right tool.

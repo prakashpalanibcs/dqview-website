@@ -6,6 +6,10 @@ metaDescription: "A golden record is the single trusted version of a master data
 tag: "Master Data"
 author: "Prakash Palani"
 slug: "what-is-a-golden-record"
+topic: "master-data"
+subtopic: "master-data-fundamentals"
+teams: ["data-governance-teams"]
+publishedAt: "2026-10-27"
 ---
 
 **The short answer.** A golden record is the single, trusted version of a customer, supplier, material or other master data entity, created when duplicate records for the same thing are found and merged. It combines the best information from each duplicate according to agreed survivorship rules, and the transactions attached to the duplicates are redirected to it, so the business works from one record instead of several conflicting ones.

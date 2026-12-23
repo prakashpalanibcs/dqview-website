@@ -6,6 +6,10 @@ metaDescription: "Data profiling examines your data to reveal its real structure
 tag: "Data Quality"
 author: "Prakash Palani"
 slug: "what-is-data-profiling"
+topic: "data-quality"
+subtopic: "data-profiling"
+teams: ["data-governance-teams"]
+publishedAt: "2026-09-16"
 ---
 
 **The short answer.** Data profiling is examining your data to understand its actual structure, content, and quality, before you act on it. It measures things like completeness, uniqueness, patterns, value distributions, and relationships, turning assumptions about your data into evidence. Profiling is the essential first step in any data quality effort or migration, because you cannot fix, clean, or migrate data well until you know what is really there. It is the difference between guessing and knowing.

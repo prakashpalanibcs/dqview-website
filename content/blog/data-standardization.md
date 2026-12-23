@@ -5,6 +5,10 @@ metaDescription: "Data standardization brings data into consistent format, struc
 tag: "Data Quality"
 author: "Prakash Palani"
 slug: "data-standardization"
+topic: "data-quality"
+subtopic: "measuring-improving-quality"
+teams: ["data-governance-teams"]
+publishedAt: "2026-09-16"
 ---
 
 **The short answer.** Data standardization is the process of bringing data into a consistent format, structure, and set of values, so the same thing is represented the same way everywhere. It covers formats (dates, phone numbers, addresses), units, codes, and naming, turning messy, inconsistent data into clean, comparable data. It is a foundational step for data quality, de-duplication, and migration, because you cannot reliably match, merge, or move data that describes the same thing in five different ways.

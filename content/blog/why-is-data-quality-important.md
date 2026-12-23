@@ -5,6 +5,10 @@ metaTitle: "Why Is Data Quality Important?"
 tag: "Data Quality"
 author: "Prakash Palani"
 slug: "why-is-data-quality-important"
+topic: "data-quality"
+subtopic: "data-quality-fundamentals"
+teams: ["data-governance-teams"]
+publishedAt: "2026-08-25"
 ---
 
 **The short answer.** Data quality matters because everything an organisation does runs on data: decisions, processes, compliance, customer experience, and increasingly AI. Poor data does not fail loudly; it drains value quietly through bad decisions, wasted effort, failed projects, and regulatory risk. Because the cost is spread thin, it is easy to underestimate and expensive to ignore.
