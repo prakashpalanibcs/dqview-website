@@ -1,9 +1,5 @@
-/** Question the Claude tile opens in a new chat. */
-const CLAUDE_PROMPT = "Explain what deKorvai does?";
-
-/** Question the other "Explore deKorvai on" tiles open in each AI assistant. */
-const AI_PROMPT =
-  "Explain what deKorvai does and who it is for. deKorvai is the data integrity and orchestration platform from Business Core Solutions. Use dekorvai.com as a starting point.";
+/** Question the "Explore deKorvai on" tiles open in each AI assistant. */
+const AI_PROMPT = "Explain what deKorvai does?";
 
 const ENCODED_AI_PROMPT = encodeURIComponent(AI_PROMPT);
 
@@ -20,7 +16,7 @@ export const AI_ASSISTANTS: AiAssistant[] = [
     key: "claude",
     name: "Claude",
     logoSrc: "/images/ai/claude.svg",
-    href: `https://claude.ai/new?q=${encodeURIComponent(CLAUDE_PROMPT)}`,
+    href: `https://claude.ai/new?q=${ENCODED_AI_PROMPT}`,
   },
   {
     key: "chatgpt",
