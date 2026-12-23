@@ -283,13 +283,13 @@ export function SolutionCustomerProof({ content }: { content: CustomerProofConte
             <span className="gradient-text">{content.titleHighlight}</span>
           </h2>
         </motion.div>
-        <div className="grid md:grid-cols-2 gap-5 max-w-3xl mx-auto">
+        <div className="flex flex-wrap justify-center gap-5 max-w-3xl mx-auto">
           {content.customers.map((customer, index) => (
             <motion.div
               key={customer.name}
               {...FADE_UP}
               transition={{ delay: index * 0.1 }}
-              className="rounded-2xl bg-surface border border-white/5 p-6"
+              className="w-full md:w-[calc(50%-0.625rem)] rounded-2xl bg-surface border border-white/5 p-6"
             >
               <h3 className="text-base font-bold text-white mb-2">{customer.name}</h3>
               <p className="text-sm text-gray-400 leading-relaxed">{customer.description}</p>

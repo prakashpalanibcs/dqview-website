@@ -6,6 +6,10 @@ metaDescription: "S/4HANA's Universal Journal (ACDOCA) merges BSEG, COEP, FAGLFL
 tag: "SAP Migration"
 author: "Prakash Palani"
 slug: "universal-journal-acdoca"
+topic: "sap-transformation"
+subtopic: "migration-objects"
+teams: ["finance"]
+publishedAt: "2026-09-16"
 ---
 
 **The short answer.** The Universal Journal is S/4HANA's single financial table, ACDOCA, that merges what ECC kept in separate tables: FI document line items (BSEG), controlling (COEP), new General Ledger (FAGLFLEXA), asset accounting, and the material ledger. One line-item table becomes the single source of truth for finance and controlling, which removes the old FI-CO reconciliation. The old tables become compatibility views, so old reports still work. For a migration, this table merge means financial data has to be transformed to the ACDOCA model and reconciled against the source, which is where the data work lives.

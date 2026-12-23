@@ -5,6 +5,10 @@ metaDescription: "Test data management provides the right data for development a
 tag: "Test Data Management"
 author: "Prakash Palani"
 slug: "test-data-management-guide"
+topic: "test-data"
+subtopic: "test-data-management"
+teams: ["qa-testing"]
+publishedAt: "2026-09-23"
 ---
 
 **The short answer.** Test data management is the practice of providing the data that development and testing need: the right data, in the right state, available when required, with sensitive information protected. It covers subsetting production down to a useful slice, masking sensitive fields, provisioning environments on demand, refreshing them as production changes, and governing the whole thing. Done well it removes a major delivery bottleneck and closes a real compliance gap at the same time.

@@ -6,6 +6,10 @@ metaDescription: "Data quality remediation fixes problems once found: correction
 tag: "Data Quality"
 author: "Prakash Palani"
 slug: "data-quality-remediation"
+topic: "data-quality"
+subtopic: "measuring-improving-quality"
+teams: ["data-governance-teams"]
+publishedAt: "2026-11-10"
 ---
 
 **The short answer.** Data quality remediation is the work of fixing data problems once they are found: correcting bad records, filling gaps, merging duplicates and, most importantly, removing the cause so the same problem stops recurring. Good remediation is prioritised by business impact, routed to the people who own the data, fixed at the source rather than downstream, and verified afterwards. Without remediation, data quality measurement just produces an ever-longer list of known problems.

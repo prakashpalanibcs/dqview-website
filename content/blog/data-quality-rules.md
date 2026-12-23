@@ -6,6 +6,10 @@ metaDescription: "Data quality rules turn a vague standard into checkable tests.
 tag: "Data Quality"
 author: "Prakash Palani"
 slug: "data-quality-rules"
+topic: "data-quality"
+subtopic: "measuring-improving-quality"
+teams: ["data-governance-teams"]
+publishedAt: "2026-09-04"
 ---
 
 **The short answer.** Data quality rules are checks that define what acceptable data looks like. The most useful ones fall into groups matching the quality dimensions: completeness rules (mandatory fields present), validity rules (formats and ranges), consistency rules (values agree across systems), uniqueness rules (no duplicates), and business rules (logic specific to your operation). The best rules encode business meaning, not just technical format, because that is where the costly errors hide.

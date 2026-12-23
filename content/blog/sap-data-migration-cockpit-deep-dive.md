@@ -5,6 +5,10 @@ metaDescription: "Working with the SAP Migration Cockpit: choosing migration obj
 tag: "SAP Migration"
 author: "Prakash Palani"
 slug: "sap-data-migration-cockpit-deep-dive"
+topic: "sap-transformation"
+subtopic: "tools-cockpit-vendor-selection"
+teams: ["it-data-engineering"]
+publishedAt: "2026-09-23"
 ---
 
 **The short answer.** Working with the Migration Cockpit day to day comes down to four things: choosing the right migration objects, populating staging tables with prepared data, simulating until the run comes back clean, and handling the records that fail. Where a standard object does not fit, LTMOM lets you model a custom one. The Cockpit validates at load and reports errors clearly, but it expects data that is already correct, which is why the quality of what you put into the staging tables determines how much time you spend on error handling.

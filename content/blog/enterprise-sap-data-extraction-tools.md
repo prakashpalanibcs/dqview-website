@@ -5,6 +5,10 @@ metaDescription: "Enterprise data extraction tools for SAP migrations: ELT platf
 tag: "ETL"
 author: "Prakash Palani"
 slug: "enterprise-sap-data-extraction-tools"
+topic: "data-integration"
+subtopic: "sap-extraction-integration"
+teams: ["it-data-engineering"]
+publishedAt: "2026-09-16"
 ---
 
 **The short answer.** Enterprise data extraction tools pull data out of source systems so it can be migrated or integrated. For SAP, extraction options include RFC and BAPI for structured business objects, OData for API access, IDocs for document exchange, and direct database or JDBC reads for bulk volumes. General enterprise extraction tools (from ELT platforms to integration suites) handle many sources. But for an SAP migration, what matters is not just pulling data out, it is rule-based, repeatable extraction that feeds cleanly into profiling and transformation for S/4HANA.

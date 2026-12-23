@@ -39,7 +39,7 @@ export const MASKING_HERO: PlatformHeroProps = {
   ledgerTitle: "masking profile · customer master",
   ledgerRows: [
     { label: 'Name:  "Priya Raman"', detail: '→ "Meera Nair"', tag: "MASKED", tagStyle: "bg-violet-500/20 text-violet-300" },
-    { label: "IBAN:  NL91 ABNA 0417…", detail: "→ NLââ ââââ ââââ…", tag: "MASKED", tagStyle: "bg-violet-500/20 text-violet-300" },
+    { label: "IBAN:  NL91 ABNA 0417…", detail: "→ NL•• •••• ••••…", tag: "MASKED", tagStyle: "bg-violet-500/20 text-violet-300" },
     { label: "Customer ID (key)  100482", detail: "→ 100482", tag: "KEPT · REF INTEGRITY", tagStyle: "bg-emerald-500/20 text-emerald-300" },
     { label: "Country:  NL", detail: "→ NL", tag: "KEPT · FORMAT", tagStyle: "bg-emerald-500/20 text-emerald-300" },
   ],

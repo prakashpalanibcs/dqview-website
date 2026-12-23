@@ -5,6 +5,10 @@ metaDescription: "Research finds most S/4HANA migrations exceed budget: only 8% 
 tag: "SAP Migration"
 author: "Prakash Palani"
 slug: "s4hana-migration-over-budget"
+topic: "sap-transformation"
+subtopic: "planning-cost-risk"
+teams: ["finance", "programme-leadership"]
+publishedAt: "2026-10-12"
 ---
 
 **The short answer.** Independent research consistently finds that most S/4HANA migrations exceed budget. A 2025 Horvath study of 200 SAP user companies found only 8% finished on schedule, projects ran 30% longer on average, and more than six in ten overran budget. The causes named most often are not technical: scope expansion, custom code complexity assessed too late, inadequate data migration planning, and weak governance. Each of those is a planning failure, which means each is preventable.

@@ -6,6 +6,10 @@ metaDescription: "SAP data migration mapping translates ECC company codes, plant
 tag: "SAP S/4HANA Migration"
 author: "Prakash Palani"
 slug: "sap-data-migration-mapping"
+topic: "sap-transformation"
+subtopic: "data-preparation"
+teams: ["data-governance-teams"]
+publishedAt: "2026-11-10"
 ---
 
 **The short answer.** SAP data migration mapping connects how data is described in ECC to how S/4HANA expects it: old company codes, plants, sales organisations, account groups and other values translated to their new equivalents. The Migration Cockpit asks for these value mappings to be confirmed before data migrates. Most mapping decisions look technical but are business choices, so the people who own the data should agree them, because one wrong mapping can misroute thousands of records.

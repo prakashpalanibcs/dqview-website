@@ -6,6 +6,10 @@ metaDescription: "Improve data quality with a seven-step framework: profile, set
 tag: "Data Quality"
 author: "Prakash Palani"
 slug: "how-to-improve-data-quality"
+topic: "data-quality"
+subtopic: "measuring-improving-quality"
+teams: ["data-governance-teams"]
+publishedAt: "2026-08-25"
 ---
 
 **The short answer.** Improve data quality with a repeatable cycle: profile to find the problems, define rules for what "good" means, cleanse and de-duplicate what is broken, prevent bad data at the point of entry, monitor continuously, and govern with clear ownership. One-off clean-ups fade; this cycle makes improvement stick.

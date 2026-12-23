@@ -6,6 +6,10 @@ metaDescription: "Data migration sits inside SOX IT general controls. What audit
 tag: "Compliance"
 author: "Prakash Palani"
 slug: "data-migration-audit-requirements"
+topic: "data-security-privacy"
+subtopic: "regulation-compliance"
+teams: ["finance", "security-compliance"]
+publishedAt: "2026-10-12"
 ---
 
 **The short answer.** If your migration touches financially significant systems, auditors will test it. Under SOX, data conversion and migration sits inside IT general controls, and the evidence expected is specific: that cleansing and validation rules were applied and evidenced, and that record counts and balances match after migration with reconciliation results attached. The practical implication is that reconciliation and validation are not just good practice, they are the artefacts an auditor samples.

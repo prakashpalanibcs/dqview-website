@@ -6,6 +6,10 @@ metaDescription: "Data reconciliation proves S/4HANA matches ECC. How to reconci
 tag: "SAP Migration"
 author: "Prakash Palani"
 slug: "sap-data-reconciliation"
+topic: "sap-transformation"
+subtopic: "testing-cutover-reconciliation"
+teams: ["finance"]
+publishedAt: "2026-09-23"
 ---
 
 **The short answer.** Data reconciliation is how you prove the data in S/4HANA matches what was in ECC. It works domain by domain: financial balances tie to the trial balance, open items match by count and value, asset values agree, stock quantities line up per plant. You run it as dry-run cycles during mock migrations, investigate every variance, then do a final reconciliation around cutover with formal sign-off. A migration is not finished when the load completes; it is finished when reconciliation proves it was correct.

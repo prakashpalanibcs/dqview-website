@@ -21,13 +21,13 @@ export default function CaseStudiesListing() {
           aria-hidden="true"
           className="pointer-events-none absolute -top-48 -right-24 h-[620px] w-[760px] bg-[radial-gradient(closest-side,rgba(139,92,246,0.22),transparent_70%)]"
         />
-        <div className="relative mx-auto max-w-7xl px-6 pt-6">
+        <div className="relative mx-auto max-w-7xl px-6 pt-6 text-center">
           <CaseStudyBreadcrumb items={[{ label: "Home", href: "/" }, { label: L.breadcrumb }]} />
-          <h1 className="mt-6 max-w-[16ch] text-4xl font-extrabold leading-[1.08] tracking-tight text-white sm:text-5xl lg:text-6xl">
+          <h1 className="mx-auto mt-6 max-w-[16ch] text-4xl font-extrabold leading-[1.08] tracking-tight text-white sm:text-5xl lg:text-6xl">
             {L.title}
           </h1>
-          <p className="mt-5 max-w-[60ch] text-lg text-gray-300">{L.lede}</p>
-          <div className="mt-7 flex flex-wrap gap-3">
+          <p className="mx-auto mt-5 max-w-[60ch] text-lg text-gray-300">{L.lede}</p>
+          <div className="mt-7 flex flex-wrap justify-center gap-3">
             <Link
               href={DEMO_HREF}
               className="inline-flex items-center justify-center rounded-xl bg-gradient-to-r from-blue-500 to-violet-500 px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-blue-500/25 transition-all hover:from-blue-400 hover:to-violet-400"
@@ -46,7 +46,7 @@ export default function CaseStudiesListing() {
 
       <section id="all" className="scroll-mt-28 pb-20 pt-2">
         <div className="mx-auto max-w-7xl px-6">
-          <div role="group" aria-label={L.filterGroupLabel} className="mb-8 flex flex-wrap gap-2.5">
+          <div role="group" aria-label={L.filterGroupLabel} className="mb-8 flex flex-wrap justify-center gap-2.5">
             {L.filters.map((f) => {
               const pressed = active === f.key;
               return (

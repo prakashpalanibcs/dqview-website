@@ -6,6 +6,10 @@ metaDescription: "SAP data volume management controls how much data you carry th
 tag: "SAP Migration"
 author: "Prakash Palani"
 slug: "sap-data-volume-management"
+topic: "sap-transformation"
+subtopic: "planning-cost-risk"
+teams: ["it-data-engineering"]
+publishedAt: "2026-09-16"
 ---
 
 **The short answer.** SAP data volume management is the practice of controlling how much data your system carries, through archiving, cleanup, and deciding what to keep live versus retire. It matters most before a migration, because the volume of data you move into S/4HANA affects cost, migration time, and the size of key tables like ACDOCA. The SAP Readiness Check reports your data volume reduction potential for a reason: less data to move means a faster, cheaper, cleaner migration. The core decision is what genuinely needs to be live versus archived or left behind.

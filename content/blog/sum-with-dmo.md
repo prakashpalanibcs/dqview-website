@@ -6,6 +6,10 @@ metaDescription: "SUM's Database Migration Option combines a software update and
 tag: "SAP Migration"
 author: "Prakash Palani"
 slug: "sum-with-dmo"
+topic: "sap-transformation"
+subtopic: "migration-paths-programmes"
+teams: ["it-data-engineering"]
+publishedAt: "2026-09-16"
 ---
 
 **The short answer.** SUM (Software Update Manager) is SAP's tool for updating systems, and DMO (Database Migration Option) is the option within it that combines a software update with a database migration to SAP HANA in one run. In a brownfield move to S/4HANA, DMO upgrades your system and migrates it to HANA together, in place, keeping your system ID and host stable. It uses a shadow system so most of the work happens while you are still live, and it lets you reset cleanly if something goes wrong. It is a technical conversion tool, not a data quality tool, so your data still needs preparing first.

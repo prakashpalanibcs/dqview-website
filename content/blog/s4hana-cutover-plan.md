@@ -5,6 +5,10 @@ metaDescription: "A cutover plan is the timed runbook for switching ECC to S/4HA
 tag: "SAP Migration"
 author: "Prakash Palani"
 slug: "s4hana-cutover-plan"
+topic: "sap-transformation"
+subtopic: "testing-cutover-reconciliation"
+teams: ["it-data-engineering"]
+publishedAt: "2026-09-23"
 ---
 
 **The short answer.** A cutover plan is the timed, step-by-step runbook for switching from ECC to S/4HANA. It covers the transaction freeze in ECC, the final delta data load, the sequence of technical and business tasks with named owners and durations, the reconciliation and go or no-go checkpoints, and a rollback path. The plan is drafted early, rehearsed through mock cutovers, and improved after each rehearsal. A written cutover plan that has never been rehearsed is a theory, not a plan.

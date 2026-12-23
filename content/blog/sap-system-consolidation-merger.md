@@ -6,6 +6,10 @@ metaDescription: "After a merger the obstacle is master data: the same supplier 
 tag: "Master Data"
 author: "Prakash Palani"
 slug: "sap-system-consolidation-merger"
+topic: "sap-transformation"
+subtopic: "consolidation-rollouts"
+teams: ["programme-leadership"]
+publishedAt: "2026-10-12"
 ---
 
 **The short answer.** When two companies merge, the hard part is rarely choosing which SAP system survives. It is harmonising the master data from both, because the same customer, supplier or material exists in each system under different numbers, naming conventions and quality standards. Until that is resolved into single trusted records, the merged business cannot report as one entity. Consolidation is therefore a master data exercise wearing a systems-integration costume.

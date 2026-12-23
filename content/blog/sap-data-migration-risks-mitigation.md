@@ -5,6 +5,10 @@ metaDescription: "The main SAP migration risks, poor data quality, Business Part
 tag: "SAP Migration"
 author: "Prakash Palani"
 slug: "sap-data-migration-risks-mitigation"
+topic: "sap-transformation"
+subtopic: "planning-cost-risk"
+teams: ["it-data-engineering"]
+publishedAt: "2026-09-16"
 ---
 
 **The short answer.** The main SAP migration risks are data loss, poor data quality carried forward, broken Business Partner or financial data relationships, extended downtime, sensitive data exposed in test systems, and being unable to prove the migration was accurate. Nearly all trace to treating data as a late task. The mitigations are consistent: profile early, cleanse and de-duplicate before loading, preserve integrity through transformation, scramble non-production data, and reconcile against the source. Front-load the data work and the risk profile changes.

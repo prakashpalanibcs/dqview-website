@@ -6,6 +6,10 @@ metaDescription: "Data obfuscation is the umbrella term; masking, encryption and
 tag: "Data Protection"
 author: "Prakash Palani"
 slug: "data-obfuscation-vs-masking"
+topic: "data-security-privacy"
+subtopic: "masking-fundamentals"
+teams: ["security-compliance"]
+publishedAt: "2026-09-16"
 ---
 
 **The short answer.** Data obfuscation is the umbrella term for any technique that disguises sensitive data. Masking, encryption, tokenization, and scrambling all sit inside that umbrella. The quick distinction: encryption protects data but is reversible with a key and keeps data in scope; masking hides data and is generally irreversible, removing it from scope; and obfuscation is simply the family name for all of these. So "obfuscation vs masking" is a category error: masking is a type of obfuscation, not its rival.

@@ -5,6 +5,10 @@ metaDescription: "HIPAA allows two de-identification methods: Safe Harbor's 18 i
 tag: "Compliance"
 author: "Prakash Palani"
 slug: "hipaa-data-masking"
+topic: "data-security-privacy"
+subtopic: "regulation-compliance"
+teams: ["security-compliance"]
+publishedAt: "2026-10-12"
 ---
 
 **The short answer.** Under the HIPAA Privacy Rule there are exactly two ways to de-identify protected health information: Safe Harbor, which removes eighteen enumerated identifier categories plus a no-actual-knowledge check, and Expert Determination, where a qualified expert documents that re-identification risk is very small. Data meeting either standard falls outside the Privacy Rule. For non-production environments, masking PHI is the practical control that keeps test data usable while reducing exposure, and it should be applied before data ever reaches a lower environment.

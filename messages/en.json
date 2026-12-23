@@ -484,8 +484,10 @@
     }
   },
   "footer": {
-    "nameMeaning": "\"The Perfect Composition\" — from Tamil கோர்வை (Korvai) & Dutch de",
-    "description": "Unified data integrity platform combining data quality profiling, ETL, data masking, and agentic AI. Built for enterprise data programs.",
+    "headline1": "Everything",
+    "headline2": "falls in place.",
+    "exploreOn": "Explore deKorvai on",
+    "follow": "Follow deKorvai",
     "platform": "Platform",
     "platformLinks": {
       "dataQualityProfiling": "Data Quality Profiling",
@@ -496,6 +498,7 @@
     },
     "solutions": "Solutions",
     "solutionLinks": {
+      "masterData": "Master Data Management",
       "dataGovernance": "Data Quality Governance",
       "testDataManagement": "Test Data Management",
       "consolidation": "System Consolidation",
@@ -505,8 +508,7 @@
     "resourcesTitle": "Resources",
     "resourcesLinks": {
       "caseStudies": "Case Studies",
-      "blog": "Blog",
-      "events": "Events"
+      "blog": "Blog"
     },
     "company": "Company",
     "companyLinks": {
@@ -515,16 +517,12 @@
       "partners": "Partners"
     },
     "copyright": "© {year} Business Core Solutions. All rights reserved.",
+    "productOf": "deKorvai is a product of",
     "privacyPolicy": "Privacy Policy",
     "termsOfService": "Terms of Service",
     "cookiePolicy": "Cookie Policy"
   },
   "blog": {
-    "badge": "BLOG",
-    "title1": "Insights &",
-    "title2": "Articles",
-    "subtitle": "Insights from the Business Core Solutions team on data quality, SAP transformation, and the future of enterprise AI.",
-    "by": "By",
     "backToBlog": "Back to Blog",
     "readyToTransform": "Ready to transform your data migration?",
     "readyCta": "See how deKorvai can simplify your S/4HANA transformation program.",

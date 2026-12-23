@@ -5,6 +5,10 @@ metaDescription: "Poor data quality costs in rework, wrong decisions, project ov
 tag: "Data Quality"
 author: "Prakash Palani"
 slug: "cost-of-poor-data-quality"
+topic: "data-quality"
+subtopic: "business-case-strategy"
+teams: ["finance"]
+publishedAt: "2026-10-12"
 ---
 
 **The short answer.** Poor data quality costs money in ways that rarely appear as a single line item: rework and reconciliation time, decisions made on wrong numbers, projects that overrun because data was not fit to move, compliance exposure, and automation that acts confidently on flawed inputs. Because the cost is distributed across many small failures, it is systematically underestimated. Making it visible, by measuring quality and attaching it to business impact, is the first step to reducing it.

@@ -17,9 +17,13 @@ collections:
     fields:
       - { label: "Title", name: "title", widget: "string" }
       - { label: "Excerpt", name: "excerpt", widget: "text" }
-      - { label: "Tag", name: "tag", widget: "select", options: ["Data Quality", "SAP Migration", "SAP S/4HANA Migration", "Data Migration", "Master Data", "Test Data Management", "ETL", "Data Protection", "Data Masking", "Compliance", "Data Governance", "Agentic AI"] }
+      - { label: "Tag", name: "tag", widget: "select", options: ["Data Quality", "SAP Migration", "SAP S/4HANA Migration", "Data Migration", "Master Data", "Test Data Management", "ETL", "Data Protection", "Data Masking", "Compliance", "Data Governance", "Agentic AI", "SAP Transformation", "Data Security & Privacy", "Data Integration", "Test Data"] }
       - { label: "Author", name: "author", widget: "string" }
       - { label: "Slug", name: "slug", widget: "string" }
+      - { label: "Topic", name: "topic", widget: "select", options: ["sap-transformation", "data-quality", "data-security-privacy", "data-integration", "master-data", "test-data"] }
+      - { label: "Sub-topic", name: "subtopic", widget: "select", options: ["planning-cost-risk", "migration-objects", "migration-paths-programmes", "testing-cutover-reconciliation", "tools-cockpit-vendor-selection", "data-preparation", "consolidation-rollouts", "measuring-improving-quality", "data-governance", "data-quality-fundamentals", "monitoring-anomalies", "data-quality-tools", "business-case-strategy", "data-profiling", "regulation-compliance", "masking-by-system", "masking-fundamentals", "masking-tools", "etl", "sap-extraction-integration", "data-migration-general", "master-data-fundamentals", "duplicates-deduplication", "test-data-management", "sap-test-data"] }
+      - { label: "Teams", name: "teams", widget: "select", multiple: true, options: ["programme-leadership", "finance", "procurement", "sales", "supply-chain-manufacturing", "hr", "security-compliance", "qa-testing", "data-governance-teams", "it-data-engineering"] }
+      - { label: "Published on", name: "publishedAt", widget: "string", hint: "Date as YYYY-MM-DD; the blog lists newest first", pattern: ["^\\d{4}-\\d{2}-\\d{2}$", "Use YYYY-MM-DD"] }
       - { label: "Body", name: "body", widget: "markdown" }
 
   - name: "events"

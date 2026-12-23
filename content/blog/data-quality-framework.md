@@ -6,6 +6,10 @@ metaDescription: "A practical data quality framework in four parts: measure, def
 tag: "Data Quality"
 author: "Prakash Palani"
 slug: "data-quality-framework"
+topic: "data-quality"
+subtopic: "measuring-improving-quality"
+teams: ["data-governance-teams"]
+publishedAt: "2026-09-04"
 ---
 
 **The short answer.** A practical data quality framework is a repeatable structure for keeping data fit for use. It has four working parts: measure quality across defined dimensions, set rules and thresholds for what good looks like, fix and prevent problems at the source, and govern with clear ownership. The point of a framework is not a diagram; it is a cycle that runs continuously, so quality is maintained rather than repaired once and forgotten.

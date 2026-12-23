@@ -6,6 +6,10 @@ metaDescription: "Migrating vendors as Business Partners in S/4HANA is a hard da
 tag: "SAP Migration"
 author: "Prakash Palani"
 slug: "bp-vendor-migration-s4hana-dq-differentiator"
+topic: "sap-transformation"
+subtopic: "migration-objects"
+teams: ["procurement", "sales"]
+publishedAt: "2026-03-08"
 ---
 
 ## The Business Partner Challenge

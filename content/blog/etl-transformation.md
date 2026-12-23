@@ -6,6 +6,10 @@ metaDescription: "ETL transformation turns source data into data the target acce
 tag: "ETL"
 author: "Prakash Palani"
 slug: "etl-transformation"
+topic: "data-integration"
+subtopic: "etl"
+teams: ["it-data-engineering"]
+publishedAt: "2026-11-10"
 ---
 
 **The short answer.** ETL transformation is the middle step of extract, transform, load: the work that turns data as it exists in a source system into data the target can accept and the business can rely on. It typically covers mapping fields and values, standardising formats, cleansing errors, removing duplicates, deriving new values and validating the result against rules. For business users, transformation is where their decisions get applied: how old codes map to new ones, which record survives a duplicate, what counts as valid.

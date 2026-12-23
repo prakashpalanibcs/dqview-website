@@ -6,6 +6,10 @@ metaDescription: "SAP data migration defects are records that fail to load or lo
 tag: "SAP S/4HANA Migration"
 author: "Prakash Palani"
 slug: "sap-data-migration-defects"
+topic: "sap-transformation"
+subtopic: "testing-cutover-reconciliation"
+teams: ["it-data-engineering"]
+publishedAt: "2026-11-10"
 ---
 
 **The short answer.** An SAP data migration defect is a record that fails to load or loads incorrectly: a missing mandatory field, a reference to a customer or material that does not exist yet, a value with no mapping, or a business setting that is technically valid but wrong. Defects are normal in mock migrations; what matters is how quickly they are found, routed to the right owner, fixed at the source and re-tested. A disciplined defect process is what turns a series of mock runs into a clean cutover.

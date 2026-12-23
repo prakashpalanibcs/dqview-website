@@ -6,6 +6,10 @@ metaDescription: "Open sales order migration carries in-progress customer orders
 tag: "SAP S/4HANA Migration"
 author: "Prakash Palani"
 slug: "open-sales-order-migration-s4hana"
+topic: "sap-transformation"
+subtopic: "migration-objects"
+teams: ["sales"]
+publishedAt: "2026-11-10"
 ---
 
 **The short answer.** Open sales order migration moves customer orders that are still in progress from ECC into S/4HANA, using the Migration Cockpit object for open sales orders, so deliveries and billing can continue in the new system. For sales operations, the critical checks are that every order's customer and materials already exist in S/4HANA, that open quantities match what was outstanding, and that pricing came across correctly, because SAP's own support notes document cases of duplicated conditions and shifted decimal amounts in migrated sales order pricing.

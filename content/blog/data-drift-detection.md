@@ -6,6 +6,10 @@ metaDescription: "Data drift is a change in how data behaves over time: complete
 tag: "Data Quality"
 author: "Prakash Palani"
 slug: "data-drift-detection"
+topic: "data-quality"
+subtopic: "monitoring-anomalies"
+teams: ["data-governance-teams"]
+publishedAt: "2026-11-10"
 ---
 
 **The short answer.** Data drift is the gradual or sudden change in the characteristics of data over time: a field that starts filling differently, a jump in empty values, a new format appearing, values shifting outside their usual range. It usually follows a change somewhere upstream, such as a new process, an integration update or a different team entering data. Drift detection compares current data against its normal profile and flags meaningful changes early, before they spread into reports, decisions and downstream systems.

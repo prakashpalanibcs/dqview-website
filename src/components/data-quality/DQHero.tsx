@@ -14,7 +14,7 @@ export default function DQHero() {
       <div className="hero-glow bg-blue-600 top-1/4 left-1/4 animate-pulse-glow" />
       <div className="hero-glow bg-violet-600 bottom-1/4 right-1/4 animate-pulse-glow" style={{ animationDelay: "2s" }} />
 
-      <div className="relative z-10 max-w-6xl mx-auto px-6">
+      <div className="relative z-10 max-w-6xl mx-auto px-6 text-center">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -37,7 +37,7 @@ export default function DQHero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.3, duration: 0.8 }}
-          className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.08] text-white max-w-4xl mb-5"
+          className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.08] text-white max-w-4xl mx-auto mb-5"
         >
           {DQ_HERO.title}
           <span className="gradient-text">{DQ_HERO.titleHighlight}</span>
@@ -47,7 +47,7 @@ export default function DQHero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.5 }}
-          className="text-lg text-gray-300 max-w-3xl mb-8 leading-relaxed"
+          className="text-lg text-gray-300 max-w-3xl mx-auto mb-8 leading-relaxed"
         >
           {DQ_HERO.subtitle}
         </motion.p>
@@ -56,7 +56,7 @@ export default function DQHero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.7 }}
-          className="flex flex-col sm:flex-row gap-4 mb-5"
+          className="flex flex-col sm:flex-row justify-center gap-4 mb-5"
         >
           <a
             href={DEMO_URL}
@@ -78,7 +78,7 @@ export default function DQHero() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.9 }}
-          className="flex items-center gap-1.5 text-sm text-amber-200/70 mb-10"
+          className="flex flex-wrap items-center justify-center gap-1.5 text-sm text-amber-200/70 mb-10"
         >
           {[...Array(5)].map((_, i) => (
             <Star key={i} className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />
@@ -91,7 +91,7 @@ export default function DQHero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 1.1, duration: 0.7 }}
-          className="rounded-2xl bg-white/[0.04] border border-white/10 p-5 max-w-3xl"
+          className="rounded-2xl bg-white/[0.04] border border-white/10 p-5 max-w-3xl mx-auto text-left"
         >
           <div className="flex items-center justify-between text-[11px] tracking-[0.14em] uppercase text-gray-500 mb-4">
             <span>data quality engine · live</span>

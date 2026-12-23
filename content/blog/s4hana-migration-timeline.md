@@ -5,6 +5,10 @@ metaDescription: "An S/4HANA migration can take months to over a year. What dete
 tag: "SAP Migration"
 author: "Prakash Palani"
 slug: "s4hana-migration-timeline"
+topic: "sap-transformation"
+subtopic: "planning-cost-risk"
+teams: ["programme-leadership"]
+publishedAt: "2026-09-16"
 ---
 
 **The short answer.** An S/4HANA migration can take anywhere from several months to well over a year, and the honest answer is that it depends almost entirely on your data and your chosen approach. The technical conversion has a fairly predictable shape. What varies is the data preparation, which cannot be estimated until you have profiled. A landscape with clean data moves faster; one with years of accumulated duplicates and customisation takes longer. Profiling early is the only way to turn the timeline from a guess into a plan.

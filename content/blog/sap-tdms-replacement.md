@@ -6,6 +6,10 @@ metaDescription: "SAP TDMS is not supported in S/4HANA (SAP Note 2696183) and SA
 tag: "Test Data Management"
 author: "Prakash Palani"
 slug: "sap-tdms-replacement"
+topic: "test-data"
+subtopic: "sap-test-data"
+teams: ["qa-testing"]
+publishedAt: "2026-10-27"
 ---
 
 **The short answer.** SAP Test Data Migration Server (TDMS) is not supported in the S/4HANA context, as SAP Note 2696183 states, and that covers both its data reduction and its scrambling. SAP's own replacement service is currently available only for S/4HANA Cloud Public Edition, not on-premise or Private Edition. So organisations that relied on TDMS to give business testers realistic, protected data lose that route when they move. A replacement has to cover three jobs: selecting the right slice of data, protecting sensitive fields, and keeping relationships intact so business processes still run.

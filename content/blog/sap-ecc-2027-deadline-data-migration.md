@@ -6,6 +6,10 @@ metaDescription: "SAP ECC mainstream maintenance ends 31 December 2027, with ext
 tag: "SAP Migration"
 author: "Prakash Palani"
 slug: "sap-ecc-2027-deadline-data-migration"
+topic: "sap-transformation"
+subtopic: "planning-cost-risk"
+teams: ["programme-leadership"]
+publishedAt: "2026-08-25"
 ---
 
 **The short answer.** Mainstream maintenance for SAP ECC (EHP 6–8) ends on 31 December 2027, with optional extended maintenance to the end of 2030 at a premium. The deadline is not really about switching software. It is about whether your data is clean, complete, and ready to move, because that is what decides whether an S/4HANA migration lands on time or stalls.

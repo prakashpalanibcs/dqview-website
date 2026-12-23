@@ -6,6 +6,10 @@ metaDescription: "ETL data validation checks data as it moves, so errors are cau
 tag: "ETL"
 author: "Prakash Palani"
 slug: "etl-data-validation"
+topic: "data-integration"
+subtopic: "etl"
+teams: ["it-data-engineering"]
+publishedAt: "2026-08-25"
 ---
 
 **The short answer.** ETL data validation is the set of checks that run as data is extracted, transformed, and loaded, confirming it is complete, correct, and consistent before it reaches the target. Validating before the load, rather than after, means errors are caught while they are still cheap to fix and before they corrupt the destination system.

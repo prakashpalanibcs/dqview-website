@@ -5,6 +5,10 @@ metaDescription: "GROW with SAP delivers S/4HANA Cloud Public Edition in weeks, 
 tag: "SAP Migration"
 author: "Prakash Palani"
 slug: "sap-grow-data-readiness"
+topic: "sap-transformation"
+subtopic: "migration-paths-programmes"
+teams: ["programme-leadership"]
+publishedAt: "2026-10-12"
 ---
 
 **The short answer.** GROW with SAP is SAP's fast-track route to cloud ERP for midsize companies, built on S/4HANA Cloud Public Edition with preconfigured best practices and go-live measured in weeks. Because Public Edition is greenfield only, every piece of data you want in the new system has to be migrated in deliberately, through the Migration Cockpit. That makes data readiness the practical constraint on a GROW timeline: the configuration is standardised and fast, your data is neither.

@@ -6,6 +6,10 @@ metaDescription: "A full load takes everything; a delta load takes only what cha
 tag: "ETL"
 author: "Prakash Palani"
 slug: "full-load-vs-delta-load"
+topic: "data-integration"
+subtopic: "etl"
+teams: ["it-data-engineering"]
+publishedAt: "2026-09-16"
 ---
 
 **The short answer.** A full load extracts the entire dataset every time. A delta load extracts only what has changed since the last run. Full loads are simple and thorough but heavy on large volumes; delta loads are efficient but need a reliable way to detect changes. In an SAP migration, you typically use full loads for the initial move of a data object, then delta loads to catch the changes that happen between your test loads and the final cutover. Choosing the right one per step is what keeps extraction both accurate and efficient.

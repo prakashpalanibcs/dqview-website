@@ -6,6 +6,10 @@ metaDescription: "Data masking tools replace sensitive values with realistic one
 tag: "Data Masking"
 author: "Prakash Palani"
 slug: "data-masking-tools"
+topic: "data-security-privacy"
+subtopic: "masking-tools"
+teams: ["security-compliance"]
+publishedAt: "2026-11-10"
 ---
 
 **The short answer.** Data masking tools replace sensitive values with realistic but fictitious ones so data can be used safely for testing, development, training or sharing. They split into two kinds: static masking, which creates a permanently masked copy for non-production use, and dynamic masking, which hides values at query time based on who is asking while the stored data stays unchanged. When comparing tools, the points that matter most are whether masked data stays realistic, whether referential integrity survives across tables and systems, which sources are covered, and whether the tool handles SAP, which many lists overlook.

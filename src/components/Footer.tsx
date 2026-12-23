@@ -1,144 +1,67 @@
-"use client";
-
-import {
-  Linkedin,
-  Mail,
-  Globe,
-  ArrowUpRight,
-} from "lucide-react";
+import type { ReactElement } from "react";
+import { Mail } from "lucide-react";
 import { useTranslations } from "next-intl";
 import Link from "next/link";
+import AiAssistantLinks from "@/components/footer/AiAssistantLinks";
+import { COMPANY_SITE, CONTACT_EMAIL, FOOTER_SECTIONS, SOCIAL_LINKS } from "@/lib/footer-links";
 
-type FooterLink =
-  | { label: string; section: string; route?: never; external?: never }
-  | { label: string; route: string; section?: never; external?: never }
-  | { label: string; external: string; section?: never; route?: never };
+const LINK_STYLE =
+  "rounded-sm text-sm text-gray-400 transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-light";
 
-function scrollToSection(id: string) {
-  const el = document.getElementById(id);
-  if (el) {
-    el.scrollIntoView({ behavior: "smooth", block: "start" });
-  }
+function FooterExplore(): ReactElement {
+  const t = useTranslations("footer");
+  return (
+    <div className="col-span-2 md:col-span-4 lg:col-span-1">
+      <Link href="/" className="mb-5 inline-block">
+        <img src="/logo-horizontal.svg" alt="deKorvai home" className="h-9 w-auto" />
+      </Link>
+      <p className="mb-6 text-3xl font-semibold leading-tight tracking-tight text-white">
+        {t("headline1")} <span className="gradient-text block">{t("headline2")}</span>
+      </p>
+
+      <p id="footer-explore-label" className="mb-3 text-sm font-semibold text-gray-400">
+        {t("exploreOn")}
+      </p>
+      <AiAssistantLinks labelId="footer-explore-label" />
+
+      <p id="footer-follow-label" className="mt-7 mb-3 text-sm font-semibold text-gray-400">
+        {t("follow")}
+      </p>
+      <ul aria-labelledby="footer-follow-label" className="space-y-3 border-l border-white/10 pl-4">
+        {SOCIAL_LINKS.map((social) => (
+          <li key={social.href}>
+            <a href={social.href} target="_blank" rel="noopener noreferrer" className={LINK_STYLE}>
+              {social.label}
+            </a>
+          </li>
+        ))}
+      </ul>
+
+      <a href={`mailto:${CONTACT_EMAIL}`} className={`mt-6 inline-flex items-center gap-2 ${LINK_STYLE}`}>
+        <Mail className="h-4 w-4" aria-hidden="true" />
+        {CONTACT_EMAIL}
+      </a>
+    </div>
+  );
 }
 
-export default function Footer() {
+export default function Footer(): ReactElement {
   const t = useTranslations("footer");
-
-  const footerSections: { title: string; links: FooterLink[] }[] = [
-    {
-      title: t("platform"),
-      links: [
-        { label: t("platformLinks.dataQualityProfiling"), route: "/platform/data-quality-profiling" },
-        { label: t("platformLinks.etlPipeline"), route: "/platform/etl" },
-        { label: t("platformLinks.dataScrambling"), route: "/platform/data-masking" },
-        { label: t("platformLinks.agenticAi"), route: "/platform/agentic-ai" },
-        { label: t("platformLinks.integrations"), route: "/platform/integrations" },
-      ],
-    },
-    {
-      title: t("solutions"),
-      links: [
-        { label: t("solutionLinks.dataGovernance"), section: "use-cases" },
-        { label: t("solutionLinks.testDataManagement"), section: "use-cases" },
-        { label: t("solutionLinks.consolidation"), section: "use-cases" },
-        { label: t("solutionLinks.sapMigration"), section: "use-cases" },
-        { label: t("solutionLinks.compliance"), section: "use-cases" },
-      ],
-    },
-    {
-      title: t("resourcesTitle"),
-      links: [
-        { label: t("resourcesLinks.caseStudies"), route: "/case-studies" },
-        { label: t("resourcesLinks.blog"), route: "/blog" },
-        { label: t("resourcesLinks.events"), section: "insights" },
-      ],
-    },
-    {
-      title: t("company"),
-      links: [
-        { label: t("companyLinks.aboutUs"), section: "why-dekorvai" },
-        { label: t("companyLinks.contact"), route: "/contact" },
-        { label: t("companyLinks.partners"), section: "global-presence" },
-      ],
-    },
-  ];
 
   return (
     <footer id="contact" className="relative border-t border-white/5">
-      <div className="max-w-7xl mx-auto px-6 py-16 lg:py-20">
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 lg:gap-12">
-          <div className="col-span-2">
-            <div className="flex items-center mb-4">
-              <img
-                src="/logo-horizontal.svg"
-                alt="deKorvai"
-                className="h-9 w-auto"
-              />
-            </div>
-            <p className="text-xs text-blue-400/70 italic mb-3">
-              {t("nameMeaning")}
-            </p>
-            <p className="text-sm text-gray-500 leading-relaxed mb-6 max-w-xs">
-              {t("description")}
-            </p>
-            <div className="space-y-3">
-              <a
-                href="mailto:hello@businesscoresolutions.com"
-                className="flex items-center gap-2 text-sm text-gray-400 hover:text-blue-400 transition-colors"
-              >
-                <Mail className="w-4 h-4" />
-                hello@businesscoresolutions.com
-              </a>
-              <a
-                href="https://www.businesscoresolutions.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-2 text-sm text-gray-400 hover:text-blue-400 transition-colors"
-              >
-                <Globe className="w-4 h-4" />
-                businesscoresolutions.com
-                <ArrowUpRight className="w-3 h-3" />
-              </a>
-              <a
-                href="https://www.linkedin.com/company/dekorvai/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-2 text-sm text-gray-400 hover:text-blue-400 transition-colors"
-              >
-                <Linkedin className="w-4 h-4" />
-                deKorvai
-              </a>
-            </div>
-          </div>
-
-          {footerSections.map((section) => (
-            <div key={section.title}>
-              <h4 className="text-sm font-semibold text-white mb-4">{section.title}</h4>
-              <ul className="space-y-2.5">
+      <div className="mx-auto max-w-7xl px-6 py-16 lg:py-20">
+        <div className="grid grid-cols-2 gap-x-6 gap-y-10 md:grid-cols-4 lg:grid-cols-[minmax(280px,340px)_repeat(4,1fr)] lg:gap-10">
+          <FooterExplore />
+          {FOOTER_SECTIONS.map((section) => (
+            <div key={section.titleKey}>
+              <h4 className="mb-4 text-sm font-semibold text-white">{t(section.titleKey)}</h4>
+              <ul className="space-y-3">
                 {section.links.map((link) => (
-                  <li key={link.label}>
-                    {link.route ? (
-                      <Link
-                        href={link.route}
-                        className="text-sm text-gray-500 hover:text-gray-300 transition-colors"
-                      >
-                        {link.label}
-                      </Link>
-                    ) : link.external ? (
-                      <a
-                        href={link.external}
-                        className="text-sm text-gray-500 hover:text-gray-300 transition-colors"
-                      >
-                        {link.label}
-                      </a>
-                    ) : link.section ? (
-                      <button
-                        onClick={() => scrollToSection(link.section)}
-                        className="text-sm text-gray-500 hover:text-gray-300 transition-colors text-left cursor-pointer"
-                      >
-                        {link.label}
-                      </button>
-                    ) : null}
+                  <li key={link.href}>
+                    <Link href={link.href} className={LINK_STYLE}>
+                      {t(`${section.labelsKey}.${link.labelKey}`)}
+                    </Link>
                   </li>
                 ))}
               </ul>
@@ -146,20 +69,23 @@ export default function Footer() {
           ))}
         </div>
 
-        <div className="mt-16 pt-8 border-t border-white/5 flex flex-col md:flex-row items-center justify-between gap-4">
-          <p className="text-xs text-gray-600">
-            {t("copyright", { year: new Date().getFullYear() })}
+        <div className="mt-16 flex flex-col items-center justify-between gap-4 border-t border-white/5 pt-8 text-center text-xs text-gray-400 md:flex-row md:text-left">
+          <p>
+            {t("copyright", { year: new Date().getFullYear() })} {t("productOf")}{" "}
+            <a
+              href={COMPANY_SITE}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline underline-offset-2 hover:text-white"
+            >
+              Business Core Solutions
+            </a>
+            .
           </p>
           <div className="flex items-center gap-6">
-            <span className="text-xs text-gray-600">
-              {t("privacyPolicy")}
-            </span>
-            <span className="text-xs text-gray-600">
-              {t("termsOfService")}
-            </span>
-            <span className="text-xs text-gray-600">
-              {t("cookiePolicy")}
-            </span>
+            <span>{t("privacyPolicy")}</span>
+            <span>{t("termsOfService")}</span>
+            <span>{t("cookiePolicy")}</span>
           </div>
         </div>
       </div>

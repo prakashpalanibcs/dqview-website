@@ -6,6 +6,10 @@ metaDescription: "Data lineage records where a value came from: source, rules, v
 tag: "Data Quality"
 author: "Prakash Palani"
 slug: "data-lineage-for-sap"
+topic: "data-quality"
+subtopic: "data-governance"
+teams: ["finance", "data-governance-teams"]
+publishedAt: "2026-10-12"
 ---
 
 **The short answer.** Data lineage is the record of where a value came from: which source system it was extracted from, what rules transformed it, and how it arrived at the figure someone is now looking at. In an SAP migration it answers the question that follows every go-live, which is why a number in S/4HANA differs from the number people remember in ECC. Without lineage, that question costs days of investigation. With it, it costs minutes.

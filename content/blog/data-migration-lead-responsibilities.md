@@ -6,6 +6,10 @@ metaDescription: "The data migration lead owns scope, readiness standards, load 
 tag: "SAP Migration"
 author: "Prakash Palani"
 slug: "data-migration-lead-responsibilities"
+topic: "sap-transformation"
+subtopic: "planning-cost-risk"
+teams: ["programme-leadership"]
+publishedAt: "2026-10-12"
 ---
 
 **The short answer.** The data migration lead owns the workstream that most often decides whether an S/4HANA programme lands on time. The role covers scope (what moves, what is archived, what is dropped), readiness standards and gates, the load sequence, the mock migration cycle, reconciliation and sign-off, and escalation when business decisions stall. It is a coordination and decision-forcing role more than a technical one, and leaving it unfilled is a common and expensive omission.

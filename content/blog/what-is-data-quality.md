@@ -5,6 +5,10 @@ metaTitle: "What Is Data Quality? Definition and Dimensions"
 tag: "Data Quality"
 author: "Prakash Palani"
 slug: "what-is-data-quality"
+topic: "data-quality"
+subtopic: "data-quality-fundamentals"
+teams: ["data-governance-teams"]
+publishedAt: "2026-08-25"
 ---
 
 **The short answer.** Data quality is how well data serves its purpose, measured across dimensions such as completeness, accuracy, consistency, validity, uniqueness, and timeliness. High-quality data is fit to make decisions on and safe to run processes with. Poor-quality data quietly costs money, slows projects, and erodes trust in every report built on it.

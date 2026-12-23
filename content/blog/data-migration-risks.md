@@ -4,6 +4,10 @@ excerpt: "The main data migration risks, from data loss and downtime to poor qua
 tag: "Data Migration"
 author: "Prakash Palani"
 slug: "data-migration-risks"
+topic: "data-integration"
+subtopic: "data-migration-general"
+teams: ["it-data-engineering"]
+publishedAt: "2026-08-25"
 ---
 
 **The short answer.** The main data migration risks are data loss, poor data quality, broken relationships between records, extended downtime, security exposure in test environments, and the inability to prove the migration was accurate. Each is predictable, and each has a practical countermeasure, mostly built on profiling early, validating throughout, and reconciling at the end.

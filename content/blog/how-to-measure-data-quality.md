@@ -6,6 +6,10 @@ metaDescription: "How to measure data quality: the dimensions that matter, the m
 tag: "Data Quality"
 author: "Prakash Palani"
 slug: "how-to-measure-data-quality"
+topic: "data-quality"
+subtopic: "measuring-improving-quality"
+teams: ["data-governance-teams"]
+publishedAt: "2026-08-25"
 ---
 
 **The short answer.** Measure data quality across a set of dimensions, completeness, accuracy, consistency, validity, uniqueness, and timeliness, give each a concrete metric, set a threshold for what "good enough" means, and track the results on a scorecard. The scorecard is what turns quality from an opinion into something leaders can manage.

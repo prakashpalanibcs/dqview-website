@@ -6,6 +6,10 @@ metaDescription: "The owner decides what correct means, the steward applies it, 
 tag: "Data Quality"
 author: "Prakash Palani"
 slug: "data-quality-roles-and-responsibilities"
+topic: "data-quality"
+subtopic: "data-governance"
+teams: ["data-governance-teams"]
+publishedAt: "2026-10-27"
 ---
 
 **The short answer.** Data quality depends on a few clearly separated roles. The data owner is accountable for a domain and decides what correct means. The data steward applies that standard day to day and resolves issues. The data custodian, usually IT, runs the systems and controls that store and move the data. Data consumers use it and report problems. Most data quality failures trace back to these roles being unassigned or blurred, so that nobody is clearly responsible when a record is wrong.

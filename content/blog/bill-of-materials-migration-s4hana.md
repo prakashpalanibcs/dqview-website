@@ -6,6 +6,10 @@ metaDescription: "Bill of materials migration moves product structures into S/4H
 tag: "SAP S/4HANA Migration"
 author: "Prakash Palani"
 slug: "bill-of-materials-migration-s4hana"
+topic: "sap-transformation"
+subtopic: "migration-objects"
+teams: ["supply-chain-manufacturing"]
+publishedAt: "2026-11-10"
 ---
 
 **The short answer.** Bill of materials (BOM) migration brings product structures into S/4HANA: the header material, its components, quantities and related settings. BOMs sit in the middle of the load sequence. They depend on every header and component material already existing, and SAP lists the material BOM as a prerequisite for migrating open production orders. For engineering and production teams, the critical checks are that every component resolves, that quantities and units are right, and that duplicate or obsolete materials have been resolved before the BOM is moved.

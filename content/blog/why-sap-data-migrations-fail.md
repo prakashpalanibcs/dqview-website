@@ -5,6 +5,10 @@ metaDescription: "SAP data migrations fail mostly on data, not technology: poor 
 tag: "SAP Migration"
 author: "Prakash Palani"
 slug: "why-sap-data-migrations-fail"
+topic: "sap-transformation"
+subtopic: "planning-cost-risk"
+teams: ["programme-leadership"]
+publishedAt: "2026-09-04"
 ---
 
 **The short answer.** SAP data migrations fail mostly because of the data, not the technology. The common causes are poor data quality carried into the new system, underestimating the data preparation effort, starting the data work too late, skipping reconciliation so problems go undetected, and migrating too much. Nearly all of these trace back to treating data as a late-stage task rather than the main workstream. The fix is to profile early, clean upstream, and prove the result.

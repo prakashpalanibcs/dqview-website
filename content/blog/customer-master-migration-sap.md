@@ -6,6 +6,10 @@ metaDescription: "Customers become S/4HANA Business Partners with FLCU00 and FLC
 tag: "SAP Migration"
 author: "Prakash Palani"
 slug: "customer-master-migration-sap"
+topic: "sap-transformation"
+subtopic: "migration-objects"
+teams: ["sales"]
+publishedAt: "2026-10-27"
 ---
 
 **The short answer.** Customer master migration moves your customers from ECC into S/4HANA, where they become Business Partners carrying customer roles such as FLCU00 for financial accounting and FLCU01 for sales. For sales and finance teams the work is deciding which customers are active enough to move, resolving duplicates before they become duplicate Business Partners, and checking that the data their processes depend on, addresses, tax details, sales settings and payment terms, arrives correct rather than merely complete.

@@ -6,6 +6,10 @@ metaDescription: "PostgreSQL has no built-in dynamic masking. How the PostgreSQL
 tag: "Data Masking"
 author: "Prakash Palani"
 slug: "postgresql-data-masking"
+topic: "data-security-privacy"
+subtopic: "masking-by-system"
+teams: ["security-compliance", "it-data-engineering"]
+publishedAt: "2026-11-10"
 ---
 
 **The short answer.** PostgreSQL has no built-in dynamic data masking. The most established option inside the database is PostgreSQL Anonymizer, an open-source extension that supports both static masking, which rewrites data in a copy, and dynamic masking, which shows masked values to designated roles. Managed PostgreSQL services may not allow installing extensions, so teams on hosted platforms often mask outside the database. For test and development copies, the goal is the same as on any database: the copy should hold no real sensitive values, and masking should stay consistent with every connected system.

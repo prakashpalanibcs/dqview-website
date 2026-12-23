@@ -5,6 +5,10 @@ metaDescription: "The ROI of data quality comes from avoided cost: less rework, 
 tag: "Data Quality"
 author: "Prakash Palani"
 slug: "roi-of-data-quality"
+topic: "data-quality"
+subtopic: "business-case-strategy"
+teams: ["finance", "programme-leadership"]
+publishedAt: "2026-09-04"
 ---
 
 **The short answer.** The ROI of data quality comes from costs avoided and value unlocked: less rework, fewer failed or delayed projects, lower compliance risk, better decisions, and safer automation. Because the costs of bad data are spread across many small failures, the return is easiest to prove by baselining the current cost of poor quality, then measuring the reduction as quality improves. The model a CFO accepts is one built on avoided cost, not vague benefit.

@@ -6,6 +6,10 @@ metaDescription: "Finance data migration to S/4HANA moves balances and open item
 tag: "SAP Migration"
 author: "Prakash Palani"
 slug: "finance-data-migration-s4hana"
+topic: "sap-transformation"
+subtopic: "migration-objects"
+teams: ["finance"]
+publishedAt: "2026-10-27"
 ---
 
 **The short answer.** Finance data migration to S/4HANA usually moves balances and open items rather than full transaction history: general ledger balances, open receivables and payables, and asset values. SAP's own guidance is that only balances and open items are taken over, and that GR/IR clearing accounts must be balanced by the migration key date. For the finance team, the job is to agree the cut-off, clean up open items before the move, and sign off reconciliation that proves S/4HANA opens with the same position ECC closed with.

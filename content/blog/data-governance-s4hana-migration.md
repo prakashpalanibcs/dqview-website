@@ -5,6 +5,10 @@ metaDescription: "Migration data governance: who owns each domain, what good loo
 tag: "Data Quality"
 author: "Prakash Palani"
 slug: "data-governance-s4hana-migration"
+topic: "data-quality"
+subtopic: "data-governance"
+teams: ["data-governance-teams"]
+publishedAt: "2026-10-12"
 ---
 
 **The short answer.** Data governance in an S/4HANA migration means deciding, before the move, who owns each data domain, what good data looks like for it, who signs off that it is ready, and how those decisions are evidenced. Without it, cleansing stalls on judgement calls nobody is authorised to make, and reconciliation produces numbers nobody will sign. Governance is not bureaucracy here; it is the mechanism that keeps a migration moving.

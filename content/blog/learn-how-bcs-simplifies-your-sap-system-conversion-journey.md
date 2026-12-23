@@ -5,6 +5,10 @@ metaTitle: "How BCS Simplifies SAP System Conversion"
 tag: "SAP Migration"
 author: "Prakash Palani"
 slug: "learn-how-bcs-simplifies-your-sap-system-conversion-journey"
+topic: "sap-transformation"
+subtopic: "migration-paths-programmes"
+teams: ["programme-leadership"]
+publishedAt: "2026-03-08"
 ---
 ## The Global Shift to S/4HANA
 

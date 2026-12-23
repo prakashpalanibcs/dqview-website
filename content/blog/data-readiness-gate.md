@@ -5,6 +5,10 @@ metaDescription: "A readiness gate stops a programme until data meets a measured
 tag: "SAP Migration"
 author: "Prakash Palani"
 slug: "data-readiness-gate"
+topic: "sap-transformation"
+subtopic: "planning-cost-risk"
+teams: ["programme-leadership"]
+publishedAt: "2026-10-12"
 ---
 
 **The short answer.** Data readiness as a gate means the programme cannot proceed past defined checkpoints until the data meets an agreed, measured standard. It replaces the common pattern where readiness is asserted in a status meeting with one where it is demonstrated with numbers. The ingredients are a standard per object, a measurement that tests it, a named owner who signs, and the authority to hold the gate when the answer is no.

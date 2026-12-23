@@ -6,6 +6,10 @@ metaDescription: "Inventory balance migration posts opening stock into S/4HANA w
 tag: "SAP S/4HANA Migration"
 author: "Prakash Palani"
 slug: "inventory-balance-migration-s4hana"
+topic: "sap-transformation"
+subtopic: "migration-objects"
+teams: ["finance", "supply-chain-manufacturing"]
+publishedAt: "2026-11-10"
 ---
 
 **The short answer.** Inventory balance migration brings opening stock quantities and values into S/4HANA by material, plant, storage location and batch. With SAP's material inventory balance migration object, stock is posted with initial-entry movement types, 561 for unrestricted stock, 563 for quality inspection and 565 for blocked stock, which debits the inventory account and credits an initial stock clearing account. Warehouse teams own the quantities; finance owns the values. Both must reconcile to ECC, and because the migration object cannot post a 562 reversal, errors are much easier to fix before the load than after it.

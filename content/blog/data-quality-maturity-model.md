@@ -5,6 +5,10 @@ metaDescription: "Five stages of data quality maturity: unaware, reactive, measu
 tag: "Data Quality"
 author: "Prakash Palani"
 slug: "data-quality-maturity-model"
+topic: "data-quality"
+subtopic: "measuring-improving-quality"
+teams: ["data-governance-teams"]
+publishedAt: "2026-10-12"
 ---
 
 **The short answer.** A data quality maturity model describes how organisations typically progress from reactive firefighting to managed, measured quality. A workable version has five stages: unaware, reactive, measured, managed and optimised. Its value is not the label you land on but the diagnosis: knowing which stage you are at tells you what the next sensible step is, rather than attempting a capability two stages ahead of where you stand.

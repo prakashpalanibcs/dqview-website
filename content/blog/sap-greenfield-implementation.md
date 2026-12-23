@@ -6,6 +6,10 @@ metaDescription: "An SAP greenfield implementation builds a new S/4HANA system a
 tag: "SAP S/4HANA Migration"
 author: "Prakash Palani"
 slug: "sap-greenfield-implementation"
+topic: "sap-transformation"
+subtopic: "migration-paths-programmes"
+teams: ["programme-leadership"]
+publishedAt: "2026-11-10"
 ---
 
 **The short answer.** An SAP greenfield implementation builds a new S/4HANA system from scratch rather than converting the existing ECC system. Processes are redesigned, configuration starts fresh, and data is migrated selectively rather than carried over wholesale. That makes data decisions central: which records move, how they map to the new design, and how much history comes along. SAP GROW, which runs on S/4HANA Cloud Public Edition, is greenfield only, so the same data decisions apply there, usually on a shorter timeline.

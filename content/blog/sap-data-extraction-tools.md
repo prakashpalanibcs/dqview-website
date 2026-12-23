@@ -6,6 +6,10 @@ metaDescription: "Extracting data from SAP: RFC and BAPI, OData, IDocs and direc
 tag: "ETL"
 author: "Prakash Palani"
 slug: "sap-data-extraction-tools"
+topic: "data-integration"
+subtopic: "sap-extraction-integration"
+teams: ["it-data-engineering"]
+publishedAt: "2026-09-04"
 ---
 
 **The short answer.** SAP data can be extracted several ways, each suited to a different job: RFC and BAPI calls for structured business objects, OData services for modern API access, IDocs for document-style exchange, and direct database or JDBC reads for bulk table extraction. The right method depends on what you are extracting, how much, and whether you need business logic applied or raw table data. For migrations, rule-based extraction that keeps records consistent matters more than the transport itself.

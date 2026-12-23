@@ -6,6 +6,10 @@ metaDescription: "The SAP Readiness Check scans ECC and flags simplification ite
 tag: "SAP Migration"
 author: "Prakash Palani"
 slug: "sap-readiness-check"
+topic: "sap-transformation"
+subtopic: "planning-cost-risk"
+teams: ["it-data-engineering"]
+publishedAt: "2026-09-16"
 ---
 
 **The short answer.** The SAP Readiness Check is a free SAP tool, launched via SAP Note 2290622, that you run against your existing ECC system before a migration. It produces a dashboard flagging what stands between you and S/4HANA: relevant simplification items, custom code impact, add-on compatibility, sizing, recommended Fiori apps, data volume reduction potential, and a financial data quality check. It is a planning tool, not a fix. What it flags on the data side, quality and volume, is work you still have to do, and it is best started early.

@@ -6,6 +6,10 @@ metaDescription: "ECC to S/4HANA migration step by step: assess, prepare data, e
 tag: "SAP Migration"
 author: "Prakash Palani"
 slug: "ecc-to-s4hana-migration"
+topic: "sap-transformation"
+subtopic: "migration-paths-programmes"
+teams: ["programme-leadership"]
+publishedAt: "2026-09-04"
 ---
 
 **The short answer.** Migrating from SAP ECC to S/4HANA follows a clear sequence: assess your landscape and choose an approach, prepare and clean your data, extract from ECC, transform and map to the S/4HANA data model, load through the Migration Cockpit, then validate and reconcile before cutover. The technical steps are well understood; the step that decides the timeline is data preparation, so start it early.

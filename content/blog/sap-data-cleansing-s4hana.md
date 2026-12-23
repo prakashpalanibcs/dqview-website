@@ -6,6 +6,10 @@ metaDescription: "SAP data cleansing before S/4HANA fixes customer, supplier, ma
 tag: "SAP S/4HANA Migration"
 author: "Prakash Palani"
 slug: "sap-data-cleansing-s4hana"
+topic: "sap-transformation"
+subtopic: "data-preparation"
+teams: ["data-governance-teams"]
+publishedAt: "2026-11-10"
 ---
 
 **The short answer.** SAP data cleansing before S/4HANA is the work of fixing customer, supplier, material and finance data in ECC so it migrates cleanly and the new system starts trustworthy. Technical teams can find problems at scale, but the business has to own the fixes: deciding which duplicates are the same entity, supplying missing tax and bank details, confirming that settings reflect how the business really operates, and deciding what history is worth keeping. Cleansing done in the source, before the move, is far cheaper than cleansing done in S/4HANA after it.

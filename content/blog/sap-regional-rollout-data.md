@@ -6,6 +6,10 @@ metaDescription: "A regional rollout lowers risk per wave but runs two systems i
 tag: "SAP Migration"
 author: "Prakash Palani"
 slug: "sap-regional-rollout-data"
+topic: "sap-transformation"
+subtopic: "consolidation-rollouts"
+teams: ["programme-leadership"]
+publishedAt: "2026-10-12"
 ---
 
 **The short answer.** A regional rollout migrates one country or region at a time rather than everything at once. It lowers risk per wave but creates a problem full migrations do not have: for a period you are running the old and new systems side by side, with master data that must stay consistent across both. The data decisions that matter are which master data is global versus local, how you keep the two worlds aligned during the transition, and how each wave reconciles.

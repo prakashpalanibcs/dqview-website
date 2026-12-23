@@ -6,6 +6,10 @@ metaDescription: "A mock migration rehearses the full extract, transform and loa
 tag: "SAP Migration"
 author: "Prakash Palani"
 slug: "mock-migrations-s4hana"
+topic: "sap-transformation"
+subtopic: "testing-cutover-reconciliation"
+teams: ["qa-testing"]
+publishedAt: "2026-09-23"
 ---
 
 **The short answer.** A mock migration is a full rehearsal of the extract, transform, and load sequence against a copy of the target, run before the real cutover. Practitioner guidance is consistent: run at least two, using the full production data volume rather than a sample, because volume-dependent problems only appear at full scale. Mock one finds the defects, mock two confirms they are closed. You measure elapsed time against your cutover window and reconcile every run. A migration that reaches cutover without full mock runs is operating on hope rather than evidence.

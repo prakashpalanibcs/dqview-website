@@ -5,6 +5,10 @@ metaDescription: "Auditors test IT general controls under PCAOB AS 2201 across f
 tag: "Compliance"
 author: "Prakash Palani"
 slug: "sox-data-controls"
+topic: "data-security-privacy"
+subtopic: "regulation-compliance"
+teams: ["finance", "security-compliance"]
+publishedAt: "2026-10-12"
 ---
 
 **The short answer.** SOX itself does not name specific IT controls. What happens in practice is that auditors test IT general controls under PCAOB standard AS 2201 across four domains: access to programs and data, program changes, program development, and computer operations. Data work sits mainly in program development, where the expectations are that cleansing and validation rules were applied and evidenced, and that migrated data reconciles. The evidence standard is system-generated, complete, dated and attributable.

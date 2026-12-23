@@ -4,6 +4,10 @@ excerpt: "Why organizations need to rethink their data foundations to fully leve
 tag: "Agentic AI"
 author: "Prakash Palani"
 slug: "rethinking-data-foundations-agentic-ai"
+topic: "data-quality"
+subtopic: "business-case-strategy"
+teams: ["programme-leadership", "data-governance-teams"]
+publishedAt: "2026-03-08"
 ---
 ## The Shift from Data-Centric to Decision-Centric AI
 

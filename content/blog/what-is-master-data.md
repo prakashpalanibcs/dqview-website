@@ -5,6 +5,10 @@ metaDescription: "Master data is your core business entities: customers, product
 tag: "Master Data"
 author: "Prakash Palani"
 slug: "what-is-master-data"
+topic: "master-data"
+subtopic: "master-data-fundamentals"
+teams: ["data-governance-teams"]
+publishedAt: "2026-09-04"
 ---
 
 **The short answer.** Master data is the core business entities an organisation operates on: customers, products, vendors, employees, and similar. Unlike transactions, which record events, master data describes the things those events involve, and it is meant to be shared consistently across systems. Master data management (MDM) is the practice of keeping that data accurate, complete, and free of duplicates, so the whole business works from one trusted version of each entity.

@@ -5,6 +5,10 @@ metaDescription: "Separate tools for profiling, ETL, masking and monitoring add 
 tag: "Data Quality"
 author: "Prakash Palani"
 slug: "data-tool-sprawl"
+topic: "data-quality"
+subtopic: "business-case-strategy"
+teams: ["programme-leadership"]
+publishedAt: "2026-10-12"
 ---
 
 **The short answer.** Most enterprises end up with separate tools for data profiling, ETL, masking and monitoring, bought at different times by different teams for different problems. Each was a reasonable purchase. Together they create costs that never appear on a single line: multiple licences and renewals, integration work between them, handoffs where data and context get lost, and specialists who each know one tool. Consolidation is worth evaluating not because fewer tools is inherently better, but because the seams between tools are where effort and errors accumulate.

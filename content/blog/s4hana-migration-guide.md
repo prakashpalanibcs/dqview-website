@@ -5,6 +5,10 @@ metaDescription: "S/4HANA migration phase by phase: assess, plan, prepare data, 
 tag: "SAP Migration"
 author: "Prakash Palani"
 slug: "s4hana-migration-guide"
+topic: "sap-transformation"
+subtopic: "migration-paths-programmes"
+teams: ["programme-leadership"]
+publishedAt: "2026-09-16"
 ---
 
 **The short answer.** An S/4HANA migration runs in phases: assess (readiness check and profiling), plan (approach and scope), prepare data (cleanse, de-duplicate, Business Partner conversion), convert or build (technical conversion or new implementation), migrate data (extract, transform, load), test and reconcile, then cut over and stabilise. The technical steps are well understood. The phase that decides success is data preparation, because S/4HANA's stricter model rejects data that ECC tolerated. Get the data right and the rest follows.

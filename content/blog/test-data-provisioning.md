@@ -5,6 +5,10 @@ metaTitle: "Test Data Provisioning: Request to Refresh"
 tag: "Test Data Management"
 author: "Prakash Palani"
 slug: "test-data-provisioning"
+topic: "test-data"
+subtopic: "test-data-management"
+teams: ["qa-testing"]
+publishedAt: "2026-09-04"
 ---
 
 **The short answer.** Test data provisioning is the process of delivering the right data to a non-production environment when a team needs it. Done well, it is self-service and fast: a tester requests a dataset and receives a ready, safe, production-like environment in minutes rather than waiting days for a manual copy. The steps are request, subset, protect sensitive data, deliver, and refresh.

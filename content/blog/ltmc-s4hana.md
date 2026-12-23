@@ -6,6 +6,10 @@ metaDescription: "LTMC opened the S/4HANA Migration Cockpit but is deprecated si
 tag: "SAP Migration"
 author: "Prakash Palani"
 slug: "ltmc-s4hana"
+topic: "sap-transformation"
+subtopic: "tools-cockpit-vendor-selection"
+teams: ["it-data-engineering"]
+publishedAt: "2026-09-04"
 ---
 
 **The short answer.** LTMC (Legacy Transfer Migration Cockpit) was the transaction that opened the SAP S/4HANA Migration Cockpit. It is important to know that LTMC has been deprecated since S/4HANA 2020 and made read-only from the 2021 release, replaced by the Migrate Your Data Fiori app. The concepts LTMC introduced, migration objects, staging tables, and LTMOM for custom mapping, carry forward into the current tool. If you are on a recent S/4HANA release, you use Migrate Your Data, not LTMC.

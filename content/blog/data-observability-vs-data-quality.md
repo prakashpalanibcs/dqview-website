@@ -6,6 +6,10 @@ metaDescription: "Data observability monitors pipeline health; data quality meas
 tag: "Data Quality"
 author: "Prakash Palani"
 slug: "data-observability-vs-data-quality"
+topic: "data-quality"
+subtopic: "data-quality-fundamentals"
+teams: ["data-governance-teams"]
+publishedAt: "2026-09-04"
 ---
 
 **The short answer.** Data observability tells you when something is wrong with your data pipelines; data quality tells you whether the data itself is fit to use. Observability is about monitoring health and catching incidents; quality is about measuring and fixing the data. You need both, but they answer different questions, and confusing them leaves gaps.
