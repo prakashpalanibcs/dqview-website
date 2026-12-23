@@ -3,6 +3,7 @@ import { Mail } from "lucide-react";
 import { useTranslations } from "next-intl";
 import Link from "next/link";
 import AiAssistantLinks from "@/components/footer/AiAssistantLinks";
+import LogoTileLink from "@/components/footer/LogoTileLink";
 import { COMPANY_SITE, CONTACT_EMAIL, FOOTER_SECTIONS, SOCIAL_LINKS } from "@/lib/footer-links";
 
 const LINK_STYLE =
@@ -27,12 +28,10 @@ function FooterExplore(): ReactElement {
       <p id="footer-follow-label" className="mt-7 mb-3 text-sm font-semibold text-gray-400">
         {t("follow")}
       </p>
-      <ul aria-labelledby="footer-follow-label" className="space-y-3 border-l border-white/10 pl-4">
+      <ul aria-labelledby="footer-follow-label" className="flex flex-wrap gap-2.5">
         {SOCIAL_LINKS.map((social) => (
           <li key={social.href}>
-            <a href={social.href} target="_blank" rel="noopener noreferrer" className={LINK_STYLE}>
-              {social.label}
-            </a>
+            <LogoTileLink href={social.href} logoSrc={social.logoSrc} label={social.label} />
           </li>
         ))}
       </ul>

@@ -3,14 +3,16 @@
 import { motion } from "framer-motion";
 import { Globe, MapPin, Users, Clock } from "lucide-react";
 import { useTranslations } from "next-intl";
+import Image from "next/image";
 
+// Flags are image files because Windows shows flag emoji as plain letters such as "NL".
 const offices = [
-  { key: "almere", flag: "🇳🇱", hq: true },
-  { key: "myrtleBeach", flag: "🇺🇸", hq: false },
-  { key: "leicester", flag: "🇬🇧", hq: false },
-  { key: "walldorf", flag: "🇩🇪", hq: false },
-  { key: "chennai", flag: "🇮🇳", hq: false },
-  { key: "blacktown", flag: "🇦🇺", hq: false },
+  { key: "almere", flagSrc: "/images/flags/nl.svg", hq: true },
+  { key: "myrtleBeach", flagSrc: "/images/flags/us.svg", hq: false },
+  { key: "leicester", flagSrc: "/images/flags/gb.svg", hq: false },
+  { key: "walldorf", flagSrc: "/images/flags/de.svg", hq: false },
+  { key: "chennai", flagSrc: "/images/flags/in.svg", hq: false },
+  { key: "blacktown", flagSrc: "/images/flags/au.svg", hq: false },
 ];
 
 const stats = [
@@ -54,7 +56,14 @@ export default function GlobalPresence() {
               transition={{ delay: index * 0.08 }}
               className="group rounded-xl bg-surface border border-white/5 p-5 text-center hover:border-blue-500/20 hover:bg-white/[0.03] transition-all"
             >
-              <span className="text-3xl mb-3 block">{office.flag}</span>
+              <Image
+                src={office.flagSrc}
+                alt=""
+                width={40}
+                height={30}
+                unoptimized
+                className="mx-auto mb-3 rounded-sm ring-1 ring-white/10"
+              />
               <h3 className="text-sm font-semibold text-white mb-1">
                 {t(`offices.${office.key}.city`)}
               </h3>
